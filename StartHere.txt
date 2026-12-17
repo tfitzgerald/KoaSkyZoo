@@ -1,0 +1,40 @@
+KOA'S SKY ZOO     /     WINDOWS PUBLIC BETA 18.1-beta.1
+
+Welcome to Mistvale! Take a picture, film an animal and bring it home for the village screening.
+
+Extract the whole archive first. Double-click KoaSkyZoo.exe for portable play or Install.exe to copy the game to your Windows account and add a desktop shortcut. No password or administrator access required. The installer expects all five companion files in place. Keep the Runtime folder intact. This beta is unsigned. Verify the release checksum and publisher before opening.
+
+Designed for 64-bit Windows 11 with a Vulkan-capable graphics driver and .NET Framework 4.8. The first launch builds shaders and prepares local speech. If performance is slow, select Settings and Light. Balanced is the default. For a faster GPU, try Cinema. Frame rates are targets.
+
+Choose an empty slot and First flight with Koa. Click the gold action or use the indicated key. Hold Forward for takeoff. Steer through the rings, open Camera, photograph the red panda, record a short film and return to the cinema. Koa handles the first landing. Pause for help, a break or free exploration. Continue expedition restores an existing world. This update shares saves with beta 18.0. Versions through 17 keep separate saves. Back up your entire beta save folder before testing.
+
+Reef expedition
+  After the first screening choose Explore. In the village click Reef expedition or press U. From L, select Reef expedition for a quick dive or use List then Dive on a particular generated island.
+  Swim with WASD or the left stick. Rise with Space or A. Descend with Ctrl or the left trigger. The camera starts in first person underwater. Tab switches targets.
+  Press C to frame an animal. In the camera E scans, Enter takes a photo and R films. On a controller use Y, X, right trigger and right bumper respectively.
+  After filming click Village cinema, then press E at the screen. Press I to claim Tillo's reward and buy the reef scooter. Press U to surface or Enter to board when the camera is shut.
+  Esc at camp also opens the Lost Beacon story, Original islands and Virtual zoo when on foot. Screen all 18 original subjects to earn Master Naturalist. Generated wildlife expands the collection separately.
+
+After your first screening
+  Arrows or WASD move. Right drag looks around. Home resets the view.
+  Enter boards or lands outside camera mode. Space rises and Ctrl descends.
+  L opens the island atlas. J opens the journal. E interacts. B builds.
+  C toggles the camera. Enter takes a photo. R records. E scans in field camera mode.
+  K opens village portraits. Esc backs out or pauses. F5 saves. F11 toggles full screen.
+
+Xbox-style controller
+  Use D-pad to move through menus, A to choose, B to return. The bumpers cycle buttons.
+  During First Flight follow the gold action with A. Hold A to lift off. Left stick steers.
+  In free play move with left stick and look with right stick. D-pad Up opens actions.
+  A jumps or rises. Left trigger lowers. X interacts. Y toggles camera.
+  Right trigger takes a photo. Right bumper films or boards outside the camera.
+  View opens the atlas. Menu pauses. On a profile press X to enter a name.
+  Switch letters with Left and Right. A adds, X erases and Y moves to Save name.
+
+Narration is generated locally using available English Windows voices. If it is unavailable, use the written prompts. The game does not use a webcam or microphone. Wildlife media records the game screen. No account, internet connection or telemetry is required. Saves, photos and films are stored in the Godot app_userdata folder under %APPDATA% in Koa's Sky Zoo - Public Beta 18. Narration is cached under %LOCALAPPDATA%\KoaSkyZoo18\Narrator1. Temporary runtime data is removed after normal exit.
+
+To uninstall, remove the Koa Sky Zoo 18.1 shortcut and %LOCALAPPDATA%\Programs\KoaSkyZoo18_1, or the portable folder. Keep the save folder to retain your collection.
+
+Adults can report a bug or suggest an improvement on the project's GitHub Issues page. Never post children's personal details, account names or private files.
+
+Copyright 2026 Thane Fitzgerald. All rights reserved in original game content. Free for personal play. Third-party components retain their respective licenses. See Godot_Licenses.txt.

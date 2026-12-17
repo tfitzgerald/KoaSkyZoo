@@ -1,0 +1,56 @@
+# Koa’s Sky Zoo
+
+![Koa in Mistvale, ready for a balloon expedition](media/title.png)
+
+**Can you bring a red panda to movie night without taking it off its island?**
+
+Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a three-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
+
+[Windows beta and trailer](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v18.1.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+
+## Take your first flight
+
+1. On the release page, download **KoaSkyZoo_18_1_Windows.zip**. GitHub’s automatic source archives contain showcase materials only.
+2. Extract the whole ZIP. Run **KoaSkyZoo.exe** directly, or use **Install.exe** for a desktop shortcut. Keep the Runtime folder beside the game.
+3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
+4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
+
+![A red panda in Koa's camera](media/camera.png)
+
+## Your next movie is underwater
+
+![Koa on a first-person reef dive](media/dive.png)
+
+In the camera press **E** to scan, **Enter** to photograph and **R** to record. After filming select **Village cinema** and press **E** to show your movie. Visit the workshop with **I** to claim Tillo’s reward.
+
+On land, pause to find **Lost Beacon story** and **Original islands**. Screen all 18 original species for the Master Naturalist title. The growing archipelago has a separate set of discoveries.
+
+## Play your way
+
+| Action | Keyboard and mouse | Xbox-style controller |
+|---|---|---|
+| Move and look | WASD or arrows, right drag | Left and right sticks |
+| Board or land during free exploration | Enter outside camera mode | Right bumper outside camera mode |
+| Camera, photo, film | C, Enter, R | Y, right trigger, right bumper |
+| Explore destinations | L | View |
+| Pause | Esc | Menu |
+| Pick an action | Click the button | D-pad Up during free play |
+| Navigate menus | Click | D-pad, A and B |
+
+The guided flight handles landing. Missing a ring is fine. Three independent save slots let family members keep their discoveries separate on one PC.
+
+![The village screening shows the player's red panda movie](media/premiere.png)
+
+## Before playing
+
+- This unsigned Windows x64 beta targets Windows 11 with Vulkan graphics and .NET Framework 4.8. Check the ZIP against the release checksum. Windows may display a reputation warning.
+- Select **Settings → Light** for slower computers. Frame rates depend on the GPU. The first launch may take longer while shaders and local narration are prepared.
+- Koa uses an installed English Windows voice when available. Written instructions always work.
+- The game is offline. Its camera records the game world only. No sign-in, microphone or webcam is needed. This update shares beta 18.0 saves. Earlier versions through 17 use separate folders.
+- Controller inputs were simulated during development. Wider physical hardware testing is welcome.
+
+## Help improve the beta
+
+Adults, tell us where a player got stuck, which control they tried and what happened. GitHub issues are public. Leave out children's names, faces, recordings, save files and personal details.
+
+Free for personal play. This repository contains the public showcase and feedback forms. The game source, working art files and development tools are private. See [player information](StartHere.txt) for notices and removal instructions.

@@ -1,0 +1,29 @@
+name: Share a playtest observation
+description: Help make the next expedition easier or more fun
+title: "[Playtest] "
+body:
+  - type: markdown
+    attributes:
+      value: Adults, please describe only the game. Leave out names, ages, personal details and images of players.
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Which part?
+      options:
+        - First walk
+        - Balloon flight
+        - Photography or filming
+        - Movie night
+        - Returning to an island
+        - Free exploration
+        - Accessibility
+  - type: textarea
+    id: experience
+    attributes:
+      label: What felt exciting, confusing or difficult?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What change would you like to try?
