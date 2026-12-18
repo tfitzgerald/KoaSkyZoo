@@ -1,5 +1,13 @@
 # Koa’s Sky Zoo
 
+<p align="center">
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v18.1.0-beta.1/KoaSkyZoo_18_1_Windows.zip"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v18.1.0-beta.1/KoaSkyZoo_18_Trailer.mp4"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
+</p>
+
+**Windows 11 · Public beta 18.1** — Extract the entire ZIP, then open **KoaSkyZoo.exe**. No GitHub account needed to play.
+
 ![Koa in Mistvale, ready for a balloon expedition](media/title.png)
 
 **Can you bring a red panda to movie night without taking it off its island?**
@@ -10,7 +18,7 @@ Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and re
 
 ## Take your first flight
 
-1. On the release page, download **KoaSkyZoo_18_1_Windows.zip**. GitHub’s automatic source archives contain showcase materials only.
+1. Click **Download & Play** above to get **KoaSkyZoo_18_1_Windows.zip**. GitHub’s automatic source archives contain showcase materials only.
 2. Extract the whole ZIP. Run **KoaSkyZoo.exe** directly, or use **Install.exe** for a desktop shortcut. Keep the Runtime folder beside the game.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
