@@ -1,4 +1,6 @@
-KOA'S SKY ZOO     /     WINDOWS PUBLIC BETA 18.1-beta.1
+KOA'S SKY ZOO     /     WINDOWS PUBLIC BETA 18.2-beta.1
+
+Open Wildlife viewer on the title screen to explore 37 views. Use Left and Right to browse, A and D to orbit, Up and Down to zoom and Esc to return. Viewing wildlife does not award discoveries.
 
 Welcome to Mistvale! Take a picture, film an animal and bring it home for the village screening.
 
@@ -6,7 +8,7 @@ Extract the whole archive first. Double-click KoaSkyZoo.exe for portable play or
 
 Designed for 64-bit Windows 11 with a Vulkan-capable graphics driver and .NET Framework 4.8. The first launch builds shaders and prepares local speech. If performance is slow, select Settings and Light. Balanced is the default. For a faster GPU, try Cinema. Frame rates are targets.
 
-Choose an empty slot and First flight with Koa. Click the gold action or use the indicated key. Hold Forward for takeoff. Steer through the rings, open Camera, photograph the red panda, record a short film and return to the cinema. Koa handles the first landing. Pause for help, a break or free exploration. Continue expedition restores an existing world. This update shares saves with beta 18.0. Versions through 17 keep separate saves. Back up your entire beta save folder before testing.
+Choose an empty slot and First flight with Koa. Click the gold action or use the indicated key. Hold Forward for takeoff. Steer through the rings, open Camera, photograph the red panda, record a short film and return to the cinema. Koa handles the first landing. Pause for help, a break or free exploration. Continue expedition restores an existing world. This update shares saves with 18.0 and 18.1. Versions through 17 keep separate saves. Back up your entire beta save folder before testing.
 
 Reef expedition
   After the first screening choose Explore. In the village click Reef expedition or press U. From L, select Reef expedition for a quick dive or use List then Dive on a particular generated island.
@@ -33,7 +35,7 @@ Xbox-style controller
 
 Narration is generated locally using available English Windows voices. If it is unavailable, use the written prompts. The game does not use a webcam or microphone. Wildlife media records the game screen. No account, internet connection or telemetry is required. Saves, photos and films are stored in the Godot app_userdata folder under %APPDATA% in Koa's Sky Zoo - Public Beta 18. Narration is cached under %LOCALAPPDATA%\KoaSkyZoo18\Narrator1. Temporary runtime data is removed after normal exit.
 
-To uninstall, remove the Koa Sky Zoo 18.1 shortcut and %LOCALAPPDATA%\Programs\KoaSkyZoo18_1, or the portable folder. Keep the save folder to retain your collection.
+To uninstall, remove the Koa Sky Zoo 18.2 shortcut and %LOCALAPPDATA%\Programs\KoaSkyZoo18_2, or the portable folder. Keep the save folder to retain your collection.
 
 Adults can report a bug or suggest an improvement on the project's GitHub Issues page. Never post children's personal details, account names or private files.
 
