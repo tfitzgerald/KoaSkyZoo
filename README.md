@@ -1,12 +1,14 @@
 # Koa’s Sky Zoo
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/Koa-20.5-Windows.zip"><img src="media/download.png" width="218" alt="Download & Play" /></a>
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/01-Introduction.mp4"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/KoaSkyZoo-20.5-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://www.youtube.com/watch?v=_v6pgk45c3s"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 20.5** — Extract the entire ZIP, then open **KoaSkyZoo.exe**. No GitHub account needed to play.
+**Windows 11 · Public beta 20.5** — Free offline game. [Download the installer (342 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/KoaSkyZoo-20.5-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/Koa-20.5-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
+
+[How to play](https://www.youtube.com/watch?v=TpHPbzT_jrs) · [Full walkthrough](https://www.youtube.com/watch?v=EukfiadN860)
 
 ![Koa in Mistvale, ready for a balloon expedition](media/title.png)
 
@@ -22,8 +24,8 @@ Select **Wildlife viewer** on the title screen to browse 37 views of creatures, 
 
 ## Take your first flight
 
-1. Click **Download & Play** above to get **Koa-20.5-Windows.zip**. GitHub’s automatic source archives contain showcase materials only.
-2. Extract the whole ZIP. Run **KoaSkyZoo.exe** directly, or use **Install.exe** for a desktop shortcut. Keep the Runtime folder beside the game.
+1. Open **KoaSkyZoo-20.5-Setup.exe** and confirm installation. No separate ZIP is needed.
+2. Open **Koa Sky Zoo 20.5 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
 
