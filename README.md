@@ -1,12 +1,12 @@
 # Koa’s Sky Zoo
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v18.2.0-beta.1/KoaSkyZoo_18_2_Windows.zip"><img src="media/download.png" width="218" alt="Download & Play" /></a>
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v18.2.0-beta.1/KoaSkyZoo_18_Trailer.mp4"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/Koa-20.5-Windows.zip"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/01-Introduction.mp4"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 18.2** — Extract the entire ZIP, then open **KoaSkyZoo.exe**. No GitHub account needed to play.
+**Windows 11 · Public beta 20.5** — Extract the entire ZIP, then open **KoaSkyZoo.exe**. No GitHub account needed to play.
 
 ![Koa in Mistvale, ready for a balloon expedition](media/title.png)
 
@@ -14,15 +14,15 @@
 
 Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a three-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-[Windows beta and trailer](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v18.2.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+[Windows beta and trailer](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.5.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
 
 ## Explore the new wildlife
 
-Select **Wildlife viewer** on the title screen to browse 37 views of creatures, plants and Emerald Canopy. Use the arrow keys to browse and zoom, A and D to orbit, and Esc to return. The trailer shows the 18.0 artwork.
+Select **Wildlife viewer** on the title screen to browse 37 views of creatures, plants and Emerald Canopy. Use the arrow keys to browse and zoom, A and D to orbit, and Esc to return. Follow birds in flight and look for the new feather and flower details.
 
 ## Take your first flight
 
-1. Click **Download & Play** above to get **KoaSkyZoo_18_2_Windows.zip**. GitHub’s automatic source archives contain showcase materials only.
+1. Click **Download & Play** above to get **Koa-20.5-Windows.zip**. GitHub’s automatic source archives contain showcase materials only.
 2. Extract the whole ZIP. Run **KoaSkyZoo.exe** directly, or use **Install.exe** for a desktop shortcut. Keep the Runtime folder beside the game.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
@@ -58,7 +58,7 @@ The guided flight handles landing. Missing a ring is fine. Three independent sav
 - This unsigned Windows x64 beta targets Windows 11 with Vulkan graphics and .NET Framework 4.8. Check the ZIP against the release checksum. Windows may display a reputation warning.
 - Select **Settings → Light** for slower computers. Frame rates depend on the GPU. The first launch may take longer while shaders and local narration are prepared.
 - Koa uses an installed English Windows voice when available. Written instructions always work.
-- The game is offline. Its camera records the game world only. No sign-in, microphone or webcam is needed. This update shares saves with 18.0 and 18.1. Earlier versions through 17 use separate folders.
+- The game is offline. Its camera records the game world only. No sign-in, microphone or webcam is needed. This build uses the 19.7 save folder. Keep your older saves and game folder if upgrading from 18.2.
 - Controller inputs were simulated during development. Wider physical hardware testing is welcome.
 
 ## Help improve the beta
@@ -66,3 +66,4 @@ The guided flight handles landing. Missing a ring is fine. Three independent sav
 Adults, tell us where a player got stuck, which control they tried and what happened. GitHub issues are public. Leave out children's names, faces, recordings, save files and personal details.
 
 Free for personal play. This repository contains the public showcase and feedback forms. The game source, working art files and development tools are private. See [player information](StartHere.txt) for notices and removal instructions.
+

@@ -1,6 +1,16 @@
-KOA'S SKY ZOO     /     WINDOWS PUBLIC BETA 18.2-beta.1
+KOA'S SKY ZOO     /     WINDOWS ART PREVIEW 20.5
+
+Birds now follow wide crossing routes. In Wildlife Viewer the camera follows flying birds.
+
+New in 20.4 — scalloped sea fans, curled fiddleheads, finer feathers, scales and dewbell flowers.
+
+The wildlife viewer now previews each animal in motion. Land animals step in place for inspection.
+
+The previous edition added layered plumage, finer coats, sculpted aquatic profiles and veined foliage.
 
 Open Wildlife viewer on the title screen to explore 37 views. Use Left and Right to browse, A and D to orbit, Up and Down to zoom and Esc to return. Viewing wildlife does not award discoveries.
+
+Distant islands have hanging cliffs, groves and animated waterfalls. Koa steers along solid obstacles on foot. If a click-to-walk path is blocked, click beside the obstruction to go around it.
 
 Welcome to Mistvale! Take a picture, film an animal and bring it home for the village screening.
 
@@ -8,16 +18,18 @@ Extract the whole archive first. Double-click KoaSkyZoo.exe for portable play or
 
 Designed for 64-bit Windows 11 with a Vulkan-capable graphics driver and .NET Framework 4.8. The first launch builds shaders and prepares local speech. If performance is slow, select Settings and Light. Balanced is the default. For a faster GPU, try Cinema. Frame rates are targets.
 
-Choose an empty slot and First flight with Koa. Click the gold action or use the indicated key. Hold Forward for takeoff. Steer through the rings, open Camera, photograph the red panda, record a short film and return to the cinema. Koa handles the first landing. Pause for help, a break or free exploration. Continue expedition restores an existing world. This update shares saves with 18.0 and 18.1. Versions through 17 keep separate saves. Back up your entire beta save folder before testing.
+Choose Explore freely for instant access to all islands. M opens flight routes to the six original islands. L opens all generated islands. Enter boards or lands at the nearest pier. Select Free flight on the route map to leave a guided crossing. The ship climbs or brakes before rocks. Steer toward any island, including the outer rock peaks. The gold beacon marks a landing pier. Press Enter to land at the nearest pier, or point toward an island and press G to approach the marked island automatically. G again releases the controls. Hold Shift to cruise faster. The atlas remains optional. Nearby islands reveal their full terrain, vegetation and active daytime wildlife before landing. Slow down or hover to watch animals from the gondola.
+
+First flight with Koa is optional. During the lesson use L or M to leave and choose your own route. Click the gold action or use the indicated key. Hold Forward for takeoff. Steer through the rings, open Camera, photograph the red panda, record a short film and return to the cinema. Koa handles the first landing. Pause for help, a break or free exploration. Continue expedition restores an existing world. This update shares the 19.7 save folder.
 
 Reef expedition
-  After the first screening choose Explore. In the village click Reef expedition or press U. From L, select Reef expedition for a quick dive or use List then Dive on a particular generated island.
+  In the village click Reef expedition or press U. From L, select Reef expedition for a quick dive or use List then Dive on a particular generated island.
   Swim with WASD or the left stick. Rise with Space or A. Descend with Ctrl or the left trigger. The camera starts in first person underwater. Tab switches targets.
   Press C to frame an animal. In the camera E scans, Enter takes a photo and R films. On a controller use Y, X, right trigger and right bumper respectively.
   After filming click Village cinema, then press E at the screen. Press I to claim Tillo's reward and buy the reef scooter. Press U to surface or Enter to board when the camera is shut.
   Esc at camp also opens the Lost Beacon story, Original islands and Virtual zoo when on foot. Screen all 18 original subjects to earn Master Naturalist. Generated wildlife expands the collection separately.
 
-After your first screening
+Exploration controls
   Arrows or WASD move. Right drag looks around. Home resets the view.
   Enter boards or lands outside camera mode. Space rises and Ctrl descends.
   L opens the island atlas. J opens the journal. E interacts. B builds.
@@ -33,10 +45,24 @@ Xbox-style controller
   View opens the atlas. Menu pauses. On a profile press X to enter a name.
   Switch letters with Left and Right. A adds, X erases and Y moves to Save name.
 
-Narration is generated locally using available English Windows voices. If it is unavailable, use the written prompts. The game does not use a webcam or microphone. Wildlife media records the game screen. No account, internet connection or telemetry is required. Saves, photos and films are stored in the Godot app_userdata folder under %APPDATA% in Koa's Sky Zoo - Public Beta 18. Narration is cached under %LOCALAPPDATA%\KoaSkyZoo18\Narrator1. Temporary runtime data is removed after normal exit.
+Narration is generated locally using available English Windows voices. If it is unavailable, use the written prompts. The game does not use a webcam or microphone. Wildlife media records the game screen. No account, internet connection or telemetry is required. Saves, photos and films are stored in the Godot app_userdata folder under %APPDATA% in Koa's Sky Zoo - 19.7 Preview. Narration is cached under %LOCALAPPDATA%\KoaSkyZoo205\Narrator1. Temporary runtime data is removed after normal exit.
 
-To uninstall, remove the Koa Sky Zoo 18.2 shortcut and %LOCALAPPDATA%\Programs\KoaSkyZoo18_2, or the portable folder. Keep the save folder to retain your collection.
+To uninstall, remove the Koa Sky Zoo 20.5 Preview shortcut and %LOCALAPPDATA%\Programs\KoaSkyZoo205Preview, or the portable folder. Keep the save folder to retain your collection.
 
 Adults can report a bug or suggest an improvement on the project's GitHub Issues page. Never post children's personal details, account names or private files.
 
 Copyright 2026 Thane Fitzgerald. All rights reserved in original game content. Free for personal play. Third-party components retain their respective licenses. See Godot_Licenses.txt.
+
+Discover a growing world
+  A new expedition starts with 48 wild islands and 384 generated residents, plus the original 18 subjects. Continue expedition advances the season, adds one island with eight residents, and adds one resident to every earlier wild island. Just opening the title screen does not advance time. L opens the Atlas during free exploration. Choose Newest island or use Chart new skies for another advance. There is a limit of 4,096 expeditions per slot.
+  Press L during free exploration and choose Newest island. The first and third daytime entries are new species. Select a profile and Visit species. The game builds their anatomy and branching structures offline from saved rules, without loading an animal or flower model. Your discoveries stay on their islands. Other residents still use the art library. A new slot begins with its first pair on island 48. Continue expedition or Chart new skies for the next pair.
+
+Village Cinema Jury
+  Record a film, take a photo of the same subject and press E near the village screen. Let the whole film play to enter the awards. Browse results in the Virtual zoo. Left and Right change films during free play. Esc leaves the cinema.
+  Audience reaction (30) rewards lively, clear footage. Ticket sales (20) simulate a 100-seat house. At recording time you get 35 tickets plus 5 for each other exhibit up to 40 extra, 15 for an existing photo and 10 for a gold portrait or scan. Every 5 tickets earn a point.
+  Cuteness and charm (20) reward a centred close-up. Interaction (20) rewards animal attention, movement or another nearby subject in frame. Framing (10) rewards keeping the subject near the centre. Plants can also enter.
+  Bronze starts at 45, silver at 65 and gold at 85. Replays keep the same result. Refilming replaces that subject's entry. Awards compare completed entries in the current save slot. Ties favour the first exhibit.
+
+The gondola wings respond automatically to flight speed and climb. They settle at a hover or when docked.
+The tail fans spread in flight, follow steering with a short delay and change pitch during climbs and descents. No additional controls are needed.
+

@@ -1,36 +1,19 @@
-# Koa’s Sky Zoo • Public Beta 18.2
+# Koa’s Sky Zoo 20.5 | Windows 11 public beta
 
-**Your first mission is to bring a red panda movie back to Mistvale.** Find Koa’s balloon, fly through the rings and make a film that your village can watch. Explore at your own pace afterwards.
+[Download the free Windows game](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/Koa-20.5-Windows.zip) · [Watch the introduction](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/01-Introduction.mp4)
 
-Download **KoaSkyZoo_18_2_Windows.zip** under Assets. Extract it and open KoaSkyZoo.exe. Install.exe adds an optional desktop shortcut. Choose First flight with Koa in an empty slot. For a short look at the adventure, play KoaSkyZoo_18_Trailer.mp4.
+Extract the entire **Koa-20.5-Windows.zip** and open **KoaSkyZoo.exe**. Keep the Runtime folder beside it. Install.exe is optional. The automatic source archives contain only the public showcase.
 
-## What’s new
+Choose an empty slot and **First flight with Koa** to film a red panda and show your movie in the village. You can also explore freely, fly straight to an island pier, or dive beneath a reef.
 
-- Meet the remodeled zoo and expedition wildlife, look for new flowers and swim through kelp.
-- Choose Wildlife viewer from the title screen to browse 37 views without changing your expedition.
+## What changed
 
-## Returning features
+- Birds fly wider routes and keep moving while you approach. The wildlife viewer follows their flight.
+- Look for more detailed feathers, foliage and flowers, updated animal movement and rugged islands.
+- Try village cinema judging and compare scores for framing, interaction, charm, audience reaction and ticket sales.
 
-- Start a reef expedition from the village or atlas. Adjust swim height on a controller and return to your saved height and target.
-- Visit the cinema straight from a wild island after filming. The cinema now counts the full archipelago.
-- The Master Naturalist title is back for all 18 original species. Open Lost Beacon and the original field book from camp.
-- This release shares the 18.0 and 18.1 save folder. Back up the entire folder before testing. The footage in the trailer is from 18.0.
+## Before you play
 
-- Three graphics presets, a refreshed start screen and controller hints.
-- Local English narration with a slower pace option. An English Windows voice must be available.
-- Controller menu navigation, an actions panel and nickname entry.
-- Added save validation, backup recovery checks and game file verification.
+Free for personal play. This unsigned offline preview targets 64-bit Windows 11 with Vulkan graphics and .NET Framework 4.8. Windows may display a reputation warning. The ZIP checksum is in SHA256SUMS.txt. This build uses the 19.7 save folder. Keep your earlier installation and saves when upgrading from 18.2.
 
-## Beta notes
-
-The Windows x64 build is unsigned. Windows 11, a current Vulkan driver and .NET Framework 4.8 are recommended. Allow extra time on first launch. If a voice is unavailable, follow the captions. Keep previous releases for their saves.
-
-The trailer contains edited gameplay footage with the game soundtrack. The game has no online accounts, uploads or live chat. For feedback, adults can use GitHub Issues. Please exclude personal information.
-
-Verify the downloaded archive with PowerShell from the download folder.
-
-```powershell
-Get-FileHash .\KoaSkyZoo_18_2_Windows.zip -Algorithm SHA256
-```
-
-Compare the result with SHA256SUMS.txt. The automatically generated GitHub source archives contain only public showcase files.
+AI created the game code, images and sounds under human production and direction. [Share feedback](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose) or read the [player guide](https://github.com/tfitzgerald/KoaSkyZoo/blob/main/StartHere.txt).
