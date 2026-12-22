@@ -64,18 +64,18 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 ![A red panda film earns a Golden Reel at the village cinema](media/cinema206.png)
 
-[Watch the 53-second introduction](https://www.youtube.com/watch?v=_v6pgk45c3s) · [Share the game](https://tfitzgerald.github.io/KoaSkyZoo/)
+[Watch the 52-second introduction](https://www.youtube.com/watch?v=eAOj7tS7jbs) · [Share the game](https://tfitzgerald.github.io/KoaSkyZoo/)
 
 
 <p align="center">
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/KoaSkyZoo-20.10-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
-  <a href="https://www.youtube.com/watch?v=_v6pgk45c3s"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
+  <a href="https://www.youtube.com/watch?v=eAOj7tS7jbs"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
 **Windows 11 · Public beta 20.10** — Free offline game. [Download the installer (346 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/KoaSkyZoo-20.10-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/Koa-20.10-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
-[How to play](https://www.youtube.com/watch?v=TpHPbzT_jrs) · [Full walkthrough](https://www.youtube.com/watch?v=EukfiadN860)
+[How to play](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Full walkthrough](https://www.youtube.com/watch?v=0iz6t61exyo) · [Download the videos](videos)
 
 ![Koa in Mistvale, ready for a balloon expedition](media/title.png)
 
