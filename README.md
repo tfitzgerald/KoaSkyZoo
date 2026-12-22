@@ -1,10 +1,20 @@
 # [Koa’s Sky Zoo](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-## Choose your edition · 20.9 beta
+## Choose your edition · 20.10 beta
 
-[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.9.0-beta.1/KoaSkyZoo-20.9-Setup.exe) · [All 20.9 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.9.0-beta.1)
+[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/KoaSkyZoo-20.10-Setup.exe) · [All 20.10 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.10.0-beta.1)
 
 Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
+
+## Camera focus
+
+**The camera now recognises what’s in the brackets.** If you’re tracking a Lantern bloom on Duskwood and a Fennec steps into view, you can photograph the Fennec without changing your journal target first.
+
+Press **C**, hold the right mouse button to aim and watch the name in the upper right. When the brackets turn gold, click or press **Enter** for a photo. Press **R** for a five-second movie. The standard range is 9 m, or 12 m with the lens upgrade.
+
+Roaming animals, pollinators and flowers in the outer groves now have their own collection entries. Press **J** outside camera mode and choose **Next** to revisit your sightings. The original 18-subject challenge is unchanged.
+
+![The Duskwood camera focuses on a Fennec at two metres](media/duskwood210.png)
 
 ## Encore · Wildlife performs for the camera
 
@@ -29,12 +39,12 @@ This update revises 19 Blender models, adds fur and petal textures, and gives ge
 Every island now has **at least four times the area** inside its exploration boundary. Fly out to one of 48 generated islands and follow both trails. Each starts with **16 wildlife entries**, up from eight. Some residents only appear at night, in certain seasons or underwater.
 
 - Press **L**, choose a generated island and open **List** to see its residents. Press **Tab** in the field to switch subjects.
-- Revisit the six original islands for flowering groves, pollinators and three more ambient species per island. These visitors stay outside the field journal.
+- Revisit the six original islands for flowering groves, pollinators and three more ambient species per island. On the five survey islands, you can now photograph and film these visitors.
 - Look for the new meadow textures and watch how animals place their feet on sloping ground. Existing expedition positions adjust to the expanded islands.
 
 ![Exploring Emerald Canopy in the island expansion](media/emerald207.png)
 
-**Web beta 20.9 · Linux and Windows desktops**<br>
+**Web beta 20.10 · Linux and Windows desktops**<br>
 Fly a winged gondola, film a red panda and watch the village judge your movie. No installer or account required.
 
 1. Open the [game page](https://tfitzgerald.github.io/KoaSkyZoo/) in a desktop browser with WebGL 2 and hardware acceleration. Click **Play in browser**. The first load can transfer up to 346 MB.
@@ -58,12 +68,12 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.9.0-beta.1/KoaSkyZoo-20.9-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/KoaSkyZoo-20.10-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
   <a href="https://www.youtube.com/watch?v=_v6pgk45c3s"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 20.9** — Free offline game. [Download the installer (346 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.9.0-beta.1/KoaSkyZoo-20.9-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.9.0-beta.1/Koa-20.9-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
+**Windows 11 · Public beta 20.10** — Free offline game. [Download the installer (346 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/KoaSkyZoo-20.10-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.10.0-beta.1/Koa-20.10-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
 [How to play](https://www.youtube.com/watch?v=TpHPbzT_jrs) · [Full walkthrough](https://www.youtube.com/watch?v=EukfiadN860)
 
@@ -73,7 +83,7 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a five-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.9.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.10.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
 
 ## Explore the new wildlife
 
@@ -81,8 +91,8 @@ Select **Wildlife viewer** on the title screen to browse 37 views of creatures, 
 
 ## Take your first flight on Windows
 
-1. Open **KoaSkyZoo-20.9-Setup.exe** and confirm installation. No separate ZIP is needed.
-2. Open **Koa Sky Zoo 20.9 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
+1. Open **KoaSkyZoo-20.10-Setup.exe** and confirm installation. No separate ZIP is needed.
+2. Open **Koa Sky Zoo 20.10 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
 
