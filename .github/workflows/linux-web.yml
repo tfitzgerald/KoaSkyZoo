@@ -1,0 +1,50 @@
+name: Linux browser playtest
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  play:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - name: Prepare Chrome test driver
+        run: python3 -m pip install playwright==1.56.0
+      - name: Load the published game, start the tutorial and check the save
+        run: |
+          python3 -u - <<'PY'
+          from playwright.sync_api import sync_playwright
+          with sync_playwright() as p:
+              browser=p.chromium.launch(channel="chrome",headless=True,args=["--enable-unsafe-swiftshader","--use-angle=swiftshader"])
+              page=browser.new_page(viewport={"width":960,"height":540})
+              errors=[]
+              def log(msg):
+                  if msg.type=="error" or "Godot Engine" in msg.text or "WebGL 2.0" in msg.text:
+                      print(msg.text[:200])
+                  if "SCRIPT ERROR" in msg.text or "ERROR:" in msg.text:
+                      errors.append(msg.text[:200])
+              page.on("console",log)
+              page.on("pageerror",lambda e:errors.append(str(e)))
+              page.goto("https://tfitzgerald.github.io/KoaSkyZoo/",timeout=90000)
+              page.click("#play")
+              page.wait_for_function("document.querySelector('#cover').hidden || document.querySelector('#play').textContent==='Reload'", timeout=300000)
+              assert page.locator("#cover").is_hidden(),page.locator("#status").inner_text()
+              page.wait_for_timeout(6000)
+              page.screenshot(path="title.jpg",timeout=100000)
+              page.mouse.click(200,476)
+              page.wait_for_timeout(6000)
+              page.keyboard.press("F2")
+              page.wait_for_function("""async () => {
+                  if (!(await indexedDB.databases()).some(d=>d.name==='/userfs')) return false;
+                  return await new Promise(resolve=>{
+                      const req=indexedDB.open('/userfs');
+                      req.onsuccess=()=>{
+                          const db=req.result;
+                          const q=db.transaction('FILE_DATA').objectStore('FILE_DATA').getAllKeys();
+                          q.onsuccess=()=>{db.close();resolve(q.result.some(k=>/expedition_[0-9]+[.]json$/.test(k)))};
+                      };
+                  });
+              }""",timeout=135000,polling=1500)
+              print("PASS: Linux Chrome saved a first expedition in IndexedDB")
+              assert not errors,errors[:3]
+              browser.close()
+          PY
