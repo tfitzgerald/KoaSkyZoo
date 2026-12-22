@@ -2,7 +2,7 @@
 
 ## [▶ Play free in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-**Web beta 20.5 · Linux and Windows desktops**  
+**Web beta 20.6 · Linux and Windows desktops**<br>
 Fly a winged gondola, film a red panda and watch the village judge your movie. No installer or account required.
 
 1. Open the [game page](https://tfitzgerald.github.io/KoaSkyZoo/) in a desktop browser with WebGL 2 and hardware acceleration. Click **Play in browser**. The first load can transfer up to 341 MB.
@@ -11,16 +11,27 @@ Fly a winged gondola, film a red panda and watch the village judge your movie. N
 
 The browser edition uses lighter graphics and on-screen instructions in place of Windows voice prompts. If performance is slow, use **Settings → Light** and try a smaller window. [Tell us how it plays](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose) and include your browser and operating system.
 
+## Wildlife Cinematographer Challenge
+
+Get close to a red panda and keep it in frame for five seconds. At the village cinema, watch through the final frame for the jury’s score and your awards.
+
+- **C** opens the camera. Take a photo with **Enter** and start filming with **R**.
+- Tracking starts assisted. In free play, press **F6** in the camera or open **Z → Film awards** to switch. Follow manually with right drag, the arrow keys or the right stick.
+- Close-ups and uninterrupted framing earn up to 15 points each. Smooth movement and composition earn 10 each. Rare behaviour earns 15, interaction 10, simulated audience reaction 15 and ticket sales 10.
+- Bronze starts at 45, Silver at 65 and Gold at 85. Check all six achievements in **Film awards**. Five consecutive Gold premieres earn **Wildlife Director**. Replays leave the streak unchanged.
+
+![A red panda film earns a Golden Reel at the village cinema](media/cinema206.png)
+
 [Watch the 53-second introduction](https://www.youtube.com/watch?v=_v6pgk45c3s) · [Share the game](https://tfitzgerald.github.io/KoaSkyZoo/)
 
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/KoaSkyZoo-20.5-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.6.0-beta.1/KoaSkyZoo-20.6-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
   <a href="https://www.youtube.com/watch?v=_v6pgk45c3s"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 20.5** — Free offline game. [Download the installer (342 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/KoaSkyZoo-20.5-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/Koa-20.5-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
+**Windows 11 · Public beta 20.6** — Free offline game. [Download the installer (342 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.6.0-beta.1/KoaSkyZoo-20.6-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.6.0-beta.1/Koa-20.6-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
 [How to play](https://www.youtube.com/watch?v=TpHPbzT_jrs) · [Full walkthrough](https://www.youtube.com/watch?v=EukfiadN860)
 
@@ -28,9 +39,9 @@ The browser edition uses lighter graphics and on-screen instructions in place of
 
 **Can you bring a red panda to movie night without taking it off its island?**
 
-Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a three-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
+Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a five-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-[Windows beta and trailer](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.5.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.6.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
 
 ## Explore the new wildlife
 
@@ -38,8 +49,8 @@ Select **Wildlife viewer** on the title screen to browse 37 views of creatures, 
 
 ## Take your first flight on Windows
 
-1. Open **KoaSkyZoo-20.5-Setup.exe** and confirm installation. No separate ZIP is needed.
-2. Open **Koa Sky Zoo 20.5 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
+1. Open **KoaSkyZoo-20.6-Setup.exe** and confirm installation. No separate ZIP is needed.
+2. Open **Koa Sky Zoo 20.6 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
 
@@ -82,5 +93,3 @@ The guided flight handles landing. Missing a ring is fine. Three independent sav
 Adults, tell us where a player got stuck, which control they tried and what happened. GitHub issues are public. Leave out children's names, faces, recordings, save files and personal details.
 
 Free for personal play. This repository contains the public showcase and feedback forms. The game source, working art files and development tools are private. See [player information](StartHere.txt) for notices and removal instructions.
-
-
