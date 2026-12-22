@@ -1,4 +1,18 @@
-# Koa’s Sky Zoo
+# [Koa’s Sky Zoo](https://tfitzgerald.github.io/KoaSkyZoo/)
+
+## [▶ Play free in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
+
+**Web beta 20.5 · Linux and Windows desktops**  
+Fly a winged gondola, film a red panda and watch the village judge your movie. No installer or account required.
+
+1. Open the [game page](https://tfitzgerald.github.io/KoaSkyZoo/) in a desktop browser with WebGL 2 and hardware acceleration. Click **Play in browser**. The first load can transfer up to 341 MB.
+2. Choose **First flight with Koa** in an empty slot. Walk with the arrow keys and press **Enter** to follow the gold prompts.
+3. Press **Esc** to pause or **F2** to save. Use the same browser profile to return. Private windows and clearing site data can remove your saves. Windows saves are separate.
+
+The browser edition uses lighter graphics and on-screen instructions in place of Windows voice prompts. If performance is slow, use **Settings → Light** and try a smaller window. [Tell us how it plays](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose) and include your browser and operating system.
+
+[Watch the 53-second introduction](https://www.youtube.com/watch?v=_v6pgk45c3s) · [Share the game](https://tfitzgerald.github.io/KoaSkyZoo/)
+
 
 <p align="center">
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.5.0-beta.1/KoaSkyZoo-20.5-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
@@ -22,7 +36,7 @@ Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and re
 
 Select **Wildlife viewer** on the title screen to browse 37 views of creatures, plants and Emerald Canopy. Use the arrow keys to browse and zoom, A and D to orbit, and Esc to return. Follow birds in flight and look for the new feather and flower details.
 
-## Take your first flight
+## Take your first flight on Windows
 
 1. Open **KoaSkyZoo-20.5-Setup.exe** and confirm installation. No separate ZIP is needed.
 2. Open **Koa Sky Zoo 20.5 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
@@ -68,4 +82,5 @@ The guided flight handles landing. Missing a ring is fine. Three independent sav
 Adults, tell us where a player got stuck, which control they tried and what happened. GitHub issues are public. Leave out children's names, faces, recordings, save files and personal details.
 
 Free for personal play. This repository contains the public showcase and feedback forms. The game source, working art files and development tools are private. See [player information](StartHere.txt) for notices and removal instructions.
+
 

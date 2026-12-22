@@ -9,7 +9,7 @@ body:
     id: version
     attributes:
       label: Game version
-      placeholder: 18.2-beta.1
+      placeholder: 20.5 Web or 20.5 Windows
     validations:
       required: true
   - type: dropdown
@@ -36,4 +36,5 @@ body:
   - type: input
     id: setup
     attributes:
-      label: Windows version, graphics card and game graphics preset (optional)
+      label: Operating system, browser, graphics card and game graphics preset (optional)
+
