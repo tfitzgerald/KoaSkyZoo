@@ -1,6 +1,10 @@
 # [Koa’s Sky Zoo](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-## [▶ Play free in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
+## Choose your edition · 20.6 beta
+
+[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.6.0-beta.1/KoaSkyZoo-20.6-Setup.exe) · [All 20.6 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.6.0-beta.1)
+
+Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
 
 **Web beta 20.6 · Linux and Windows desktops**<br>
 Fly a winged gondola, film a red panda and watch the village judge your movie. No installer or account required.
