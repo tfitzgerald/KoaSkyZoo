@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Play Koa Sky Zoo • Free 3D wildlife adventure</title>
+<meta name="description" content="Fly a winged gondola, film wild creatures and premiere your movie in Mistvale. Play the free desktop browser beta on Linux or Windows.">
+<meta property="og:image" content="https://tfitzgerald.github.io/KoaSkyZoo/island.jpg">
+<link rel="icon" href="index.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#06212a;color:#fff5d8;font:17px/1.48 system-ui,sans-serif}canvas{position:fixed;inset:0;outline:0;width:100%;height:100%}
+main{position:fixed;inset:0;overflow:auto;background:linear-gradient(90deg,#041f29 3%,#072730f5 26%,#092836a6 45%,transparent 76%),url(island.jpg) 5vw center/cover no-repeat}
+article{padding:clamp(32px,7vh,96px) 6vw;max-width:670px;min-height:100%;display:flex;flex-direction:column;justify-content:center;align-items:start}
+h1{font:700 clamp(55px,7vw,112px)/.94 Georgia,serif;letter-spacing:-.045em;margin:.28em 0 .18em}
+b{color:#ffda88;font-size:13px;letter-spacing:.18em}p{max-width:405px;margin:10px 0 20px}button{font:700 18px system-ui;border:none;border-radius:12px;background:#ffd47c;color:#073137;cursor:pointer;padding:16px 30px}button:hover,button:focus{background:#fff2ce}small,footer{color:#d2e9e6;font-size:14px;max-width:420px;margin-top:14px}a{color:#ffe09f}footer{display:flex;gap:20px;flex-wrap:wrap}progress{width:min(375px,85vw);accent-color:#ffd47c}#status{margin-top:10px;max-width:420px}main[hidden]{display:none}
+@media(max-width:760px){main{background:linear-gradient(#06212a55,#06212afa 48%),url(island.jpg) center top/auto 52% no-repeat}article{padding-top:26vh}}
+</style>
+<canvas id="canvas" tabindex="0" aria-label="Koa Sky Zoo game"></canvas>
+<main id="cover"><article><b>20.5 &nbsp; / &nbsp; WEB BETA</b><h1>Koa’s<br>Sky Zoo</h1>
+<p>Fly between floating islands, film a red panda and bring your movie home for a village premiere.</p>
+<button id="play">Play in browser &nbsp; ▶</button>
+<progress id="meter" hidden></progress><div id="status" role="status"></div>
+<small>Free • Desktop keyboard and mouse • WebGL 2<br>Allow up to 341 MB for the first load. Use a regular browser window to keep local saves.</small>
+<small>Start with <strong>First flight with Koa</strong>. Press Esc to pause and F2 to save. Follow the on-screen prompts.</small>
+<footer><a href="https://www.youtube.com/watch?v=TpHPbzT_jrs" target="_blank" rel="noopener">How to play</a><a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose" target="_blank" rel="noopener">Feedback</a><a href="licenses.txt" target="_blank">Licenses</a></footer>
+<noscript>Turn on JavaScript to play.</noscript></article></main>
+<script src="index.js"></script><script>
+const files=[["isle-6365e62c739c1e32.bin", 0, 16777216, "6365e62c739c1e32fffa8955ae11b1db78c26036697a5eac936d9ea29f279c88"], ["isle-5afc6a372b16934c.bin", 16777216, 16777216, "5afc6a372b16934c65e9825686bfad830ff586a875d4eecada84ae02048cc9df"], ["isle-1426e88cde68188c.bin", 33554432, 16777216, "1426e88cde68188c29d60a2edd550ddd479aa6602831c178e19748c4485a0e4a"], ["isle-49edf7a8a99fdf62.bin", 50331648, 16777216, "49edf7a8a99fdf62f5818d13bbf58ff14fc6f116187b108db3fce78c5fff3af8"], ["isle-a41fce6623c6c3e3.bin", 67108864, 16777216, "a41fce6623c6c3e3e37a2f030559656d3571e65b648a815f4c814372a17e0445"], ["isle-32c9ebab51f2db3a.bin", 83886080, 16777216, "32c9ebab51f2db3a39e5a4463218ab330f2d339c0b4958cfd1b558880b85e576"], ["isle-417232fef33f12dc.bin", 100663296, 16777216, "417232fef33f12dc6f9a8a0e47b584e9943405a702a93c65623ad3ef2d1151f9"], ["isle-54bdcac317610701.bin", 117440512, 16777216, "54bdcac3176107011ca03648a6cb032f14e2d74d070240b59503a6677ec7e542"], ["isle-41cbe6db23a34b09.bin", 134217728, 16777216, "41cbe6db23a34b09c23483f3f327785c37f071a1e54a6efcb1059427945aca95"], ["isle-8d89b5774f2cadfc.bin", 150994944, 16777216, "8d89b5774f2cadfc45313d8b0d9541fa4d51b377f39b43ff7266f621fa4d6e03"], ["isle-868e2aefa2c177bb.bin", 167772160, 16777216, "868e2aefa2c177bbe68a4a1d631a0c5ade3dde2ce23c1605518e91f9b4be65d1"], ["isle-203334c08cfd406b.bin", 184549376, 16777216, "203334c08cfd406be57c7c580574db2927439d6e5f954a3ed250af646a6f002f"], ["isle-bcd7f2940df7ff6d.bin", 201326592, 16777216, "bcd7f2940df7ff6ddbee5f435447fbb8e9db130652945b347e3e9c43a76e38a2"], ["isle-aa092f07d34402b7.bin", 218103808, 16777216, "aa092f07d34402b7a5a8c237892bb3ccde339e7f432fa6aaccd6fca0a49d3b95"], ["isle-36ba4652a6578141.bin", 234881024, 16777216, "36ba4652a657814179f678800e7f76036cbac6081017a637c695aed367bf0822"], ["isle-ad9afee1a586507d.bin", 251658240, 16777216, "ad9afee1a586507d84ac1d8a784ecae7da9ea7bbfa8951b1cdc089f89075d1f6"], ["isle-c4bd27a5470d92e8.bin", 268435456, 16777216, "c4bd27a5470d92e86982d652383c622713cc8a0e313c25d29367a9dd3dcb2116"], ["isle-46834402fcee5901.bin", 285212672, 16185300, "46834402fcee590181f62b81c409a767958f2535d33c5a547a20c5ff6fc0fd46"]], size=301397972, display=document.querySelector('#status'),meter=document.querySelector('#meter'),play=document.querySelector('#play'),cover=document.querySelector('#cover'),canvas=document.querySelector('#canvas');
+let failed=false;
+function fail(e){failed=true;console.error(e);cover.hidden=false;meter.hidden=true;play.hidden=false;play.textContent='Reload';play.onclick=()=>location.reload();display.textContent='Could not start the game. '+String(e.message||e)}
+async function start(){
+ play.hidden=true;
+ if(!window.Engine||!window.WebAssembly||!document.createElement('canvas').getContext('webgl2'))throw Error('Use a current desktop browser with WebGL 2 and hardware acceleration enabled.');
+ const engine=new Engine({executable:'index',canvas,canvasResizePolicy:2,focusCanvas:true,args:['--main-pack','index.pck'],onExit:()=>location.reload()});
+ let next=0,done=0;const pack=new Uint8Array(size);
+ meter.hidden=false;meter.max=size;meter.value=0;display.textContent='Loading islands…';
+ async function worker(){
+ while(next<files.length&&!failed){
+ const [path,offset,n,hash]=files[next++];
+ for(let attempt=0;attempt<3;attempt++){
+ try{
+ const response=await fetch(path,{cache:attempt?'reload':'default'});
+ if(!response.ok)throw Error('Download interrupted ('+response.status+'). Check your connection.');
+ const data=await response.arrayBuffer();
+ if(data.byteLength!==n||Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('')!==hash)throw Error('Incomplete game data. Please reload.');
+ pack.set(new Uint8Array(data),offset);done+=n;meter.value=done;display.textContent='Loading islands · '+Math.floor(100*done/size)+'%';break;
+ }catch(e){if(attempt===2)throw e;await new Promise(resolve=>setTimeout(resolve,750*(1+attempt)))}
+ }
+ }}
+ await Promise.all([engine.init('index'),worker(),worker(),worker(),worker()]);
+ display.textContent='Preparing your first flight… This can take a minute.';meter.removeAttribute('value');
+ await engine.preloadFile(pack.buffer,'index.pck');await engine.start();cover.hidden=true;canvas.focus();
+}
+play.onclick=()=>start().catch(fail);
+window.addEventListener('keydown',e=>{if(cover.hidden&&['F2','F5','Tab','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault()},true);
+</script></html>
+
