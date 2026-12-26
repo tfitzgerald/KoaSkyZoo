@@ -18,6 +18,7 @@ b{color:#ffda88;font-size:13px;letter-spacing:.18em}p{max-width:405px;margin:10p
 <div class="editions"><button id="play">Play in browser &nbsp; ▶</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/KoaSkyZoo-20.18-Setup.exe">Download for Windows 11</a></div>
 <section hidden id="countChoice" style="margin:12px 0 0;font-size:14px;max-width:430px">
 <label style="cursor:pointer"><input id="countOK" type="checkbox" autocomplete="off" style="accent-color:#ffda88"> Share optional play statistics</label>
+<div id="countStatus" role="status" style="color:#d2e9e6">Off by default. You can play either way.</div>
 <details><summary style="color:#ffda88;cursor:pointer">What gets counted?</summary>
 We count visits, YouTube referrals, Windows download clicks, game starts, active time and tutorial finishes. This browser remembers your choice and last play date to estimate daily and returning players. Only totals are saved in the game’s analytics database. The counter host receives ordinary network requests. Uncheck here on your next visit to stop sharing and clear the local analytics data. Playing works either way.</details></section>
 <script>
@@ -28,13 +29,28 @@ We count visits, YouTube referrals, Windows download clicks, game starts, active
  const get=k=>{try{return localStorage.getItem(k)}catch{return null}};
  const put=(k,v)=>{try{if(v)localStorage.setItem(k,v);else localStorage.removeItem(k);return true}catch{return false}};
  let consent=false,visited=false,playing=false,active=false,last=0,input=0,ms=0;
- function send(body){
+ const status=document.querySelector('#countStatus');
+ let generation=0,failed=false;
+ async function send(body){
+  const ticket=generation;
   if(!consent)return;
-  try{fetch('https://koa-sky-zoo-counts-215.thane-fitzge-5759.chatgpt.site/v1/count',{method:'POST',body,credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,redirect:'error'}).catch(()=>{})}catch{}
+  try{const response=await fetch('https://koa-sky-zoo-counts-215.thane-fitzge-5759.chatgpt.site/v1/count',{method:'POST',body,credentials:'omit',referrerPolicy:'no-referrer',keepalive:true,redirect:'error'});
+   if(ticket!==generation||!consent)return false;
+   if(response.status!==204)throw Error();
+   if(!failed)status.textContent='Sharing is on. The counter received your statistics.';
+   return true
+  }catch{
+   if(consent&&ticket===generation){
+    failed=true;
+    status.textContent='Some statistics could not be confirmed. You can still play.'
+   }
+   return false
+  }
  }
  function enable(on){
   consent=box.checked=on;
-  if(!on){ms=0;return}
+  if(!on){generation++;failed=false;ms=0;status.textContent='Sharing is off. You can play either way.';return}
+  status.textContent=visited?'Sharing is on.':'Connecting to the counter…';
   if(!visited){
    visited=true;
    let yt=new URLSearchParams(location.search).get('utm_source')?.toLowerCase()==='youtube';
@@ -47,10 +63,12 @@ We count visits, YouTube referrals, Windows download clicks, game starts, active
  document.querySelector('#countChoice').hidden=false;
  enable(get(key)==='yes');
  document.querySelector('.installer').addEventListener('click',()=>send('click'));
- function start(){
+ async function start(){
   if(!consent)return;
   const today=day.format(new Date()),old=get(dayKey);
-  send(old===today||!put(dayKey,today)?'start':old?'returning':'first')
+  if(old===today||get(key)!=='yes')return send('start');
+  const ticket=generation;
+  if(await send(old?'returning':'first')&&consent&&generation===ticket)put(dayKey,today)
  }
  function tick(flush=false){
   const now=performance.now();
