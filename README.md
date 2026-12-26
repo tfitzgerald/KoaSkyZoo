@@ -1,12 +1,20 @@
 # [Koa’s Sky Zoo](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-## Choose your edition · 20.18 beta
+## Choose your edition · 20.18 beta 2
 
-[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/KoaSkyZoo-20.18-Setup.exe) · [All 20.18 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.18.0-beta.1)
+[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/KoaSkyZoo-20.18-Setup.exe) · [All 20.18 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.18.0-beta.2)
 
-[Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/Koa-20.18-Windows.zip) · [Web ZIP for self-hosting](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/Koa-20.18-Web.zip)
+[Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/Koa-20.18-Windows.zip) · [Web ZIP for self-hosting](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/Koa-20.18-Web.zip)
 
 Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
+
+## What changed in beta 2
+
+This is a tested rebuild of 20.18 for Windows 11 and desktop browsers. The gameplay is unchanged. If you already play in the browser, use the same link.
+
+- **Clean wildlife shots.** We checked the saved photo and all 50 frames of a five-second film on each platform. The season badge stayed out of the pictures.
+- **Seasons and saves.** Chrome cycled through all four seasons, returned to the starting season and saved the expedition in the browser.
+- **Release checks.** The paired builds passed 1,082 Windows checks and 989 web-project checks. The release process now checks for missing gameplay functions, artwork, resources and regression tests before publishing.
 
 ## Seasons at a glance
 
@@ -98,12 +106,12 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/KoaSkyZoo-20.18-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/KoaSkyZoo-20.18-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
   <a href="https://www.youtube.com/watch?v=eAOj7tS7jbs"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 20.18** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/KoaSkyZoo-20.18-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/Koa-20.18-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
+**Windows 11 · Public beta 20.18** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/KoaSkyZoo-20.18-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/Koa-20.18-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
 [How to play](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Full walkthrough](https://www.youtube.com/watch?v=0iz6t61exyo)
  · [Download the videos](videos)
@@ -114,7 +122,7 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a five-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.18.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.18.0-beta.2) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
 
 ## Explore the new wildlife
 
