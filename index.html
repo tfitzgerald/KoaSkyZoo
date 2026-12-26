@@ -16,11 +16,27 @@ b{color:#ffda88;font-size:13px;letter-spacing:.18em}p{max-width:405px;margin:10p
 <main id="cover"><article><b>20.18 &nbsp; / &nbsp; WEB BETA</b><h1>Koa’s<br>Sky Zoo</h1>
 <p>Wildlife Cinematographer Challenge · Film five seconds of wildlife and earn six awards. Press R in the camera to record. In free play, open Z → Film awards to switch tracking.</p>
 <div class="editions"><button id="play">Play in browser &nbsp; ▶</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.2/KoaSkyZoo-20.18-Setup.exe">Download for Windows 11</a></div>
-<section hidden id="countChoice" style="margin:12px 0 0;font-size:14px;max-width:430px">
-<label style="cursor:pointer"><input id="countOK" type="checkbox" autocomplete="off" style="accent-color:#ffda88"> Share optional play statistics</label>
-<div id="countStatus" role="status" style="color:#d2e9e6">Off by default. You can play either way.</div>
-<details><summary style="color:#ffda88;cursor:pointer">What gets counted?</summary>
-We count visits, YouTube referrals, Windows download clicks, game starts, active time and tutorial finishes. This browser remembers your choice and last play date to estimate daily and returning players. Only totals are saved in the game’s analytics database. The counter host receives ordinary network requests. Uncheck here on your next visit to stop sharing and clear the local analytics data. Playing works either way.</details></section>
+<section hidden id="countChoice" aria-label="Optional gameplay statistics">
+<style>
+#countChoice{width:min(100%,510px);margin:18px 0 0;padding:14px 18px 12px;border:1px solid #8fc6b87a;border-left:4px solid #ffd47c;border-radius:12px;background:#062630f5;color:#ebf5f1;font-size:15px;line-height:1.42}
+#countChoice label{display:flex;align-items:center;gap:11px;cursor:pointer;font-size:17px;line-height:1.3;color:#fff5d8;font-weight:700;min-height:32px}
+#countOK{flex:none;width:21px;height:21px;margin:0;accent-color:#ffda88;cursor:pointer}
+#countChoice label span{margin-left:auto;color:#ffda88;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+#countChoice p{max-width:none;margin:6px 0}
+#countChoice summary{cursor:pointer;color:#ffda88;font-weight:600;padding:5px 0}
+#countStatus,#countChoice details{font-size:14px;color:#cce5e3}
+#countChoice :focus-visible{outline:3px solid #ffda88;outline-offset:3px}
+@media(max-width:520px){#countChoice{padding:12px}#countChoice label{font-size:16px;gap:8px}}
+@media(min-width:761px) and (max-height:800px){article:has(#countChoice:not([hidden])){padding-block:24px}article:has(#countChoice:not([hidden])) h1{font-size:62px}}
+@media(max-width:760px){article:has(#countChoice:not([hidden])){padding-top:clamp(36px,calc(60vh - 365px),160px)}}
+@media(max-height:600px),(max-width:355px){article:has(#countChoice:not([hidden])) h1{font-size:46px;margin-block:8px}article:has(#countChoice:not([hidden]))>p{font-size:15px;margin:6px 0 14px}#countChoice{margin-top:12px}}
+</style>
+<label><input id="countOK" type="checkbox" autocomplete="off" aria-describedby="countWhy countStatus">Share anonymous gameplay stats<span>Optional</span></label>
+<p id="countWhy">Tutorial completion rates help us decide when to make Koa’s instructions clearer. Play time helps us pace new adventures.</p>
+<div id="countStatus" role="status">Sharing is off. You can play either way.</div>
+<details><summary>What we count and how to opt out</summary>
+We count visits, visits from YouTube, game starts, active play time, tutorial finishes and Windows download clicks. Your browser remembers your choice and last play date so we can estimate how many browsers play and return.
+<p>We store daily totals, without names, player IDs, photos or films. The counter receives standard network requests. Uncheck the box here to stop sharing and clear your local statistics settings. Your saved game stays intact.</p></details></section>
 <script>
 (()=>{
  if(location.origin!=='https://tfitzgerald.github.io'||!['/KoaSkyZoo/','/KoaSkyZoo/index.html'].includes(location.pathname)||navigator.webdriver||navigator.globalPrivacyControl)return;
