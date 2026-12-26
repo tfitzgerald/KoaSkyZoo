@@ -4,11 +4,28 @@
 
 [▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/KoaSkyZoo-20.18-Setup.exe) · [All 20.18 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.18.0-beta.1)
 
+[Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/Koa-20.18-Windows.zip) · [Web ZIP for self-hosting](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/Koa-20.18-Web.zip)
+
 Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
 
-## Seasons and Koa’s animation
+## Seasons at a glance
 
-- **Change the season from camp.** In free play, while on foot, press **Esc** and choose **Change season** in the upper right. Each click advances through spring, summer, autumn and winter. You can also press **L** and use **Season** at the bottom of the field atlas.
+Look beside the location panel for the season name and icon. **Press 4 or click the badge** to cycle through spring, summer, autumn and winter. You can switch on foot, in flight or underwater. In the viewfinder, clicking the badge changes the season without taking a photo. The badge stays out of saved photos and films.
+
+![Spring badge and 4 shortcut beside the location in Mistvale Hollow](media/seasons218.png)
+
+With Num Lock on, keypad **4** works too. In free play on foot, **Esc → Change season** and **L → Season** are still available.
+
+Try returning to the same spot on a generated island in different seasons. Watch for changes in the flowers and rare visitors. The original islands keep their familiar scenery. Continuing a saved expedition advances the season by one.
+
+## Around the islands
+
+- Explore uneven terrain on the six original land islands and generated islands. Terrain3D shapes the surface and Jolt handles ground collisions.
+- Look for smoke and sparks at the dock signal fires and a burst of sparks at takeoff.
+- Screen a new film at the village cinema for a fireworks celebration.
+
+## Character animation
+
 - **Koa’s nose stays in shape.** His nose now follows his head as he walks and turns, fixing the stretch you could see in motion.
 
 ## Wildlife and landscapes
@@ -88,7 +105,8 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 **Windows 11 · Public beta 20.18** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/KoaSkyZoo-20.18-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.18.0-beta.1/Koa-20.18-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
-[How to play](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Full walkthrough](https://www.youtube.com/watch?v=0iz6t61exyo) · [Download the videos](videos)
+[How to play](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Full walkthrough](https://www.youtube.com/watch?v=0iz6t61exyo)
+ · [Download the videos](videos)
 
 ![Koa in Mistvale, ready for a balloon expedition](media/title.png)
 
@@ -126,6 +144,7 @@ On land, pause to find **Lost Beacon story** and **Original islands**. Screen al
 | Move and look | WASD or arrows, right drag | Left and right sticks |
 | Board or land during free exploration | Enter outside camera mode | Right bumper outside camera mode |
 | Camera, photo, film | C, Enter, R | Y, right trigger, right bumper |
+| Change season | 4 or click the season badge | Use the field atlas |
 | Explore destinations | L | View |
 | Pause | Esc | Menu |
 | Pick an action | Click the button | D-pad Up during free play |
@@ -140,7 +159,7 @@ The guided flight handles landing. Missing a ring is fine. Three independent sav
 - This unsigned Windows x64 beta targets Windows 11 with Vulkan graphics and .NET Framework 4.8. Check the ZIP against the release checksum. Windows may display a reputation warning.
 - Select **Settings → Light** for slower computers. Frame rates depend on the GPU. The first launch may take longer while shaders and local narration are prepared.
 - Koa uses an installed English Windows voice when available. Written instructions always work.
-- The game is offline. Its camera records the game world only. No sign-in, microphone or webcam is needed. This build uses the 19.7 save folder. Keep your older saves and game folder if upgrading from 18.2.
+- The Windows game runs offline. Its camera records the game world only. No sign-in, microphone or webcam is needed. This build uses the 19.7 save folder. Keep your older saves and game folder if upgrading from 18.2.
 - Controller inputs were simulated during development. Wider physical hardware testing is welcome.
 
 ## Help improve the beta
