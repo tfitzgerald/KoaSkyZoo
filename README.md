@@ -8,7 +8,20 @@
 
 Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
 
+<!-- studio-start -->
+## Watch and play
+
+[![Watch the introduction](videos/20.20/Introduction.jpg)](https://youtu.be/2LL4DMKpOcQ) | [![Watch your first film walkthrough](videos/20.20/Walkthrough.jpg)](https://youtu.be/jP2kFIZY8KE)
+:---:|:---:
+[**Meet Koa** · 35 seconds](https://youtu.be/2LL4DMKpOcQ) | [**Your first wildlife film** · 83 seconds](https://youtu.be/jP2kFIZY8KE)
+Fly over the falls and catch the red panda waving. | Follow Koa from the camera lesson to your premiere.
+
+**Recorded in 20.20** · [Download the MP4s](videos/20.20) · [Thane on YouTube](https://www.youtube.com/@thane-s2k)
+<!-- studio-end -->
+
 ## Wildlife Film Festival
+
+[Watch the festival Short](https://youtube.com/shorts/qH5RY8MDf-M) · [Download the Short](videos/20.20/Wildlife-Festival-Short.mp4)
 
 **Can you catch the red panda waving?** Choose **Meet the red panda** on an empty save slot to start with a camera lesson. Film five seconds of wildlife, then see how your movie fares at Mistvale cinema.
 
@@ -121,18 +134,18 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 ![A red panda film earns a Golden Reel at the village cinema](media/cinema206.png)
 
-[Watch the 20.18 introduction](https://www.youtube.com/watch?v=NqBNiNASUOc) · [Share the game](https://tfitzgerald.github.io/KoaSkyZoo/)
+[Watch the introduction](#watch-and-play) · [Share the game](https://tfitzgerald.github.io/KoaSkyZoo/)
 
 
 <p align="center">
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.20.0-beta.1/KoaSkyZoo-20.20-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
-  <a href="https://www.youtube.com/watch?v=NqBNiNASUOc"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
+  <a href="#watch-and-play"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
 **Windows 11 · Public beta 20.20** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.20.0-beta.1/KoaSkyZoo-20.20-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.20.0-beta.1/Koa-20.20-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
-[Thane on YouTube](https://www.youtube.com/@thane-s2k) · [Watch the wildlife audition](https://www.youtube.com/shorts/QakGHwnd0VI) · [How to play (20.9)](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Full walkthrough](https://www.youtube.com/watch?v=xhv6QOF5zaw)
+[Thane on YouTube](https://www.youtube.com/@thane-s2k) · [Watch the wildlife audition](https://www.youtube.com/shorts/QakGHwnd0VI) · [How to play (20.9)](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Walkthrough archive (20.18)](https://www.youtube.com/watch?v=xhv6QOF5zaw)
  · [Download earlier videos](videos)
 
 ![Koa in Mistvale, ready for a balloon expedition](media/title.png)
