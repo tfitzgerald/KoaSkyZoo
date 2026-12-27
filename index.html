@@ -34,7 +34,7 @@ kbd{border:1px solid currentColor;border-radius:4px;padding:1px 6px}
 @media(max-width:540px){article{padding-top:32px}h1{font-size:60px}.lead{font-size:21px}.strip{font-size:10px}aside{padding:14px}#watch{font-size:13px}}
 </style>
 <canvas id="canvas" tabindex="0" aria-label="Koa Sky Zoo game"></canvas>
-<main id="cover"><article><b>20.21 &nbsp; / &nbsp; WEB BETA</b><h1>Koa’s<br>Sky Zoo</h1>
+<main id="cover"><article><b>20.22 &nbsp; / &nbsp; WEB BETA</b><h1>Koa’s<br>Sky Zoo</h1>
 <p class="lead">Can you catch the red panda waving?</p>
 <p>Fly between floating islands. Film five seconds of wildlife and premiere your best take at the village cinema.</p>
 <aside>
@@ -45,7 +45,7 @@ kbd{border:1px solid currentColor;border-radius:4px;padding:1px 6px}
  <p id="weekly"></p>
  <small>On foot in free play, press <kbd>7</kbd> for the local leaderboard and exports. Each Monday brings a new challenge.</small>
 </aside>
-<div class="editions"><button id="play">▶ &nbsp; Play free in browser</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.21.0-beta.1/KoaSkyZoo-20.21-Setup.exe">Download for Windows 11</a></div>
+<div class="editions"><button id="play">▶ &nbsp; Play free in browser</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.22.0-beta.1/KoaSkyZoo-20.22-Setup.exe">Download for Windows 11</a></div>
 <section hidden id="countChoice" aria-label="Optional gameplay statistics">
 <style>
 #countChoice{width:min(100%,510px);margin:18px 0 0;padding:14px 18px 12px;border:1px solid #8fc6b87a;border-left:4px solid #ffd47c;border-radius:12px;background:#062630f5;color:#ebf5f1;font-size:15px;line-height:1.42}
@@ -140,12 +140,15 @@ We count visits, visits from YouTube, game starts, active play time, tutorial fi
 </script>
 
 <progress id="meter" hidden></progress><div id="status" role="status"></div>
-<small>Free 20.21 beta • Browser requires WebGL 2 (first load about 359 MB, reusable on this device).<br>Windows 11 x64 installer is unsigned. Saves stay separate on each platform.</small>
-<small>In a new slot, choose <strong>Meet the red panda</strong> for a quick start or <strong>First flight with Koa</strong> for the whole tour. Press 4 or click the season badge to change seasons. Esc pauses and F2 saves. Follow the on-screen prompts.</small>
+<small>Free 20.22 beta • Browser requires WebGL 2 (about 284 MB to start, 359 MB total, reusable on this device).<br>Windows 11 x64 installer is unsigned. Saves stay separate on each platform.</small>
+<small>Play while more islands load. In a new slot, choose <strong>Meet the red panda</strong> for a quick start or <strong>First flight with Koa</strong> for the whole tour. Press 4 or click the season badge to change seasons. Esc pauses and F2 saves. Follow the on-screen prompts.</small>
 <footer><a href="https://www.youtube.com/watch?v=TpHPbzT_jrs" target="_blank" rel="noopener">How to play</a><a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose" target="_blank" rel="noopener">Feedback</a><a href="licenses.txt" target="_blank">Licenses</a></footer>
 <noscript>Turn on JavaScript to play.</noscript></article></main>
+<div id="voyage" hidden style="position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:10;background:#092a30f2;color:#fff6dc;font:600 14px/1.3 system-ui;padding:3px 14px;border-radius:12px 12px 0 0;white-space:nowrap">
+<span id="reach" role="status"></span> <button hidden style="font-size:14px;padding:4px 15px" id="retry222">Retry</button></div>
 <script src="index.js"></script><script>
-const files=[["isle-bfe28cd18b2d6932.bin", 0, 16777216, "2915cf076eabe9befa4f7b4472993d1d63d472b56d7cb190e7e9faae4c4f3ec7"], ["isle-00503832ce81109f.bin", 16777216, 16777216, "d29508a397fcc2ae976709eda49a73fe72f58fbca61b131b5d392ce88c47d9bf"], ["isle-24940eac45c3211c.bin", 33554432, 16777216, "cfc646ebf2eac88ca603eaeda2fed0e94176f14831775fc91b94ea33625c0a44"], ["isle-2de6935bee6d5685.bin", 50331648, 16777216, "20d6701d19afba43217e5a52607fd74a67d494256565f0a5942b0f37a8cdad2c"], ["isle-43f3c999f260813e.bin", 67108864, 16777216, "f120e0cb93d7b72d19188535c033350a5dd461702882e9d73b2563a3e676a5a8"], ["isle-b849ac1fd918980f.bin", 83886080, 16777216, "f84afa1c0f3ab9edc8beab875736b1e497ef3ea20d507a43c76a0008b1cf43ab"], ["isle-67f5f23badab8048.bin", 100663296, 16777216, "5e6e40c6411c8179ef9a176c56c538fd1da9509d3d07d51452ecca0f7fb0d53f"], ["isle-0de68ad72c000ef8.bin", 117440512, 16777216, "0f0bdf2bf2bb811773cdf54b4c96c8a56c11ec8bd6510a96e6d5ab697673b05f"], ["isle-9e360004c499c649.bin", 134217728, 16777216, "bc64d527854c092ee03fa19aa7373c7ab002864465a01c31b890b15a15853f87"], ["isle-ceba73a77a587d87.bin", 150994944, 16777216, "3d62c23182f9f4cf3fd1478fa948d3b28a457cc32998768be5ecf871168402e8"], ["isle-b7c88aa185991bd5.bin", 167772160, 16777216, "70ec0e895542bff21bdc0f690d57cf1b17704392bc11fa05ca4c647906769c63"], ["isle-40592add4c275b30.bin", 184549376, 16777216, "1163c08fa179f1b8a8d622e1898137cc716b2b2811acfb93abd642b51b7ede44"], ["isle-c70b7207af7acd1b.bin", 201326592, 16777216, "e47aab1f98af3bbd200d1242bad11d34e2fe66ead13c8d7c3bd9ccc5a5db2995"], ["isle-b04b04f8b238774b.bin", 218103808, 16777216, "7de08c7d6739a64e6941b4bb266f1cbbbfc067fa9002b92f53f75a94fae7e780"], ["isle-56f7125e85d230d6.bin", 234881024, 16777216, "38d68df70c28ca64b4150f1f0ad0a59c65241342ab50afcb5a16cac78399dd98"], ["isle-20aee163a92b5ac6.bin", 251658240, 16777216, "9234aef471d84efe238d81280caccdb20509708297c8c0aa8e7a97f25989eefd"], ["isle-9ce08d7d19141e6a.bin", 268435456, 16777216, "0a57e892a5fa881ec6858a62a0cb0c6a43c4623bf18d0063b92a526f9be76438"], ["isle-706fc05586243318.bin", 285212672, 16777216, "9814d44369715648a8d3745328c73e11d18ddbbeccf3d3c0073ba703234ae26e"], ["isle-4a59d269eb62dae6.bin", 301989888, 16777216, "17b53e3351b984e2adaa13be30f1ad5371745d8ec7e435eeba2bbdc60b9a1e29"], ["isle-785bece718f2c0d0.bin", 318767104, 16777216, "d9f2175ce6b96de646514747bc5d076f2ca76ebbe33dc535e3b00e0914499496"], ["isle-41ab37119f06af58.bin", 335544320, 14954752, "b27169f4083742c40d0728b5b863882ddad11d647be96496667be06bb46a9640"]], size=350499072, display=document.querySelector('#status'),meter=document.querySelector('#meter'),play=document.querySelector('#play'),cover=document.querySelector('#cover'),canvas=document.querySelector('#canvas');
+const outer=[["isle-c54f310842edfcce.bin", 0, 16777216, "5a84c1ccfa499e4e30c45db0bb19e0cf9818f01f128dde960723337afe4a5dd9"], ["isle-7699b6fe3e5dcb11.bin", 16777216, 16777216, "b11df1b969fdc3bfb82fc63c4c0916475f7351c6d5e821ceaf6a1c365259d0a0"], ["isle-6d8cfe8df4d35f97.bin", 33554432, 16777216, "a178150fb6ea94e42dfd72bc9198d18456a3aaa100fd505eaefe25888d21dda4"], ["isle-ddfbeacfd4ea14c3.bin", 50331648, 16777216, "cc8e9eb0e05a3892322c8fb8539dae10159f7662ec4b2715cd4c5082bde8facb"], ["isle-8d6caf094b28ae1f.bin", 67108864, 5738072, "df0224272af8722ef263bb2822ed75cae1b0970096379ee2d5c7dec84bbf3630"]], outerSize=72846936;
+const files=[["isle-e728b3278e8168ce.bin", 0, 16777216, "98d4659fab8dccc671c97a3f559daec586c0645d525e924b00ff4327dce9b21a"], ["isle-63860618f46986c7.bin", 16777216, 16777216, "eb15ded4b8cd1aac29790b32615e6acf3b0ce67f59eeb2587bf50c7a3b99e991"], ["isle-9fa63a2e2fa0874f.bin", 33554432, 16777216, "07417ef43ee294a6f7c79f3cc03d90845c84a595de592552e4d0fa4dc546b604"], ["isle-f97fc7e4eb336e73.bin", 50331648, 16777216, "1b1ef05f7e8c5a9a962d1f1a109a48f38d94b32dc4b83a6364fc49e294720c44"], ["isle-7192f85e5e732ecd.bin", 67108864, 16777216, "4f5b78d03998d0cae9c1c34cfdbaf0aefbbd1456d7ae384541ead3b123ff5754"], ["isle-cde5fbb6954e0950.bin", 83886080, 16777216, "b7b4912b21be20f65f8108e84ca61b3a5ae363ff2ee4de236fd274e5baf2e616"], ["isle-ce3be0ef8cd4497b.bin", 100663296, 16777216, "eaae011710b5f23f3486c4147519de85653d6a6b989af4aca7a939a0ce92b9eb"], ["isle-719163366609a697.bin", 117440512, 16777216, "e58b7db2bd902c510965d409128af4f81b78ac3022392a327e3d6890fd45361a"], ["isle-593e318e45dd1427.bin", 134217728, 16777216, "1007aecbc7684e7a9465891c76b8766a89c8af8d6af3022a1c9a3eb239433eb8"], ["isle-e81f252720e3c65a.bin", 150994944, 16777216, "ceca0f2fdd4934fe6667220d1f1246b43faa98074bf0ec310d5989d89a150d32"], ["isle-fdc735aed67412e7.bin", 167772160, 16777216, "826ac4ce736beae8e1c21e302cfba1c8bd1a411e44878f24446d1ae7875d1550"], ["isle-6f32510e1c09cca8.bin", 184549376, 16777216, "4f3c04830a49f306a8c79516b54003ec3f6f063c128981d3d93c921f168631b5"], ["isle-74986e17099422b8.bin", 201326592, 16777216, "46fea2675d090211c022feb7d41c496d96b50d65e65f819fd378a53bbbc5583c"], ["isle-62a538f172e6eb65.bin", 218103808, 16777216, "26beeda98b2e7c2fc73b0453c89b3312fc44d00af77a741d5c66ac04894b74ec"], ["isle-5261c275814dcd1a.bin", 234881024, 16777216, "baad0461504253204bdbcce74f87fbba568e000f3e19604c3faff5276966c762"], ["isle-fe996f9c61c957e5.bin", 251658240, 16777216, "69a5e0c7c2ade6e212af5bb97c38e0cf7ba1858a8ebe6dec1a5c021add5aa2b2"], ["isle-1febea580fce59d9.bin", 268435456, 9219308, "2edc51062f9ba3fbd170786233b95530495469ca565003f4c4bd8e8954be90ea"]], size=277654764, display=document.querySelector('#status'),meter=document.querySelector('#meter'),play=document.querySelector('#play'),cover=document.querySelector('#cover'),canvas=document.querySelector('#canvas');
 const reel=document.querySelector('#reel'),watch=document.querySelector('#watch');
 const local=new Date(),week=Math.floor((Date.now()/1000-local.getTimezoneOffset()*60-345600)/604800);
 document.querySelector('#weekly').textContent=['Steady hands · Keep your subject in frame.','Wild encounters · Catch a rare move.','Close to nature · Get a close-up.','Scenic storyteller · Frame the landscape.'][week%4];
@@ -165,8 +168,8 @@ async function start(){
  let cache;
  try{cache=await caches.open('koa-sky-zoo-assets-v1')}catch{}
  let next=0,done=0,reused=0;
- const pack=new Uint8Array(size);
- meter.hidden=false;meter.scrollIntoView({block:'center'});meter.max=size;meter.value=0;display.textContent='Loading islands…';
+ let pack=new Uint8Array(size);
+ meter.hidden=false;meter.scrollIntoView({block:'center'});meter.max=size;meter.value=0;display.textContent='Loading First Flight…';
  async function unpack(response,n,hash){
   if(!response.ok)throw Error('Download interrupted ('+response.status+'). Check your connection.');
   const data=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
@@ -195,7 +198,7 @@ async function start(){
    const entry=files[next++];
    pack.set(new Uint8Array(await load(entry)),entry[1]);
    done+=entry[2];meter.value=done;
-   display.textContent='Loading islands · '+Math.floor(100*done/size)+'%'+(reused?' · '+reused+' files reused':'');
+   display.textContent='Loading First Flight · '+Math.floor(100*done/size)+'%'+(reused?' · '+reused+' files reused':'');
   }
  }
  // Serve only Godot's exact same-origin module requests during startup.
@@ -213,13 +216,44 @@ async function start(){
   display.textContent='Preparing your first flight… This can take a minute.';meter.removeAttribute('value');
   await engine.preloadFile(pack.buffer,'index.pck');await engine.start();
  }finally{window.fetch=originalFetch;modules.clear()}
+ pack=null;
  reel.pause();cover.hidden=true;canvas.focus();
+ const panel=document.querySelector('#voyage'),status=document.querySelector('#reach'),retry=document.querySelector('#retry222');
+ let waiting=false,percent=0,stopped=false;
+ function update(){
+  status.textContent=stopped?'Island download interrupted':(waiting?'Your selection will open when ready':'Outer islands')+' · '+percent+'%';
+ }
+ window.koaVoyage={
+  wait(){waiting=true;update()},cancel(){waiting=false;update()},
+  ready(){panel.hidden=true;panel.dataset.ready='yes'},
+  failed(){status.textContent='Please reload to reconnect the islands.';retry.hidden=false;retry.onclick=()=>location.reload()}
+ };
+ async function sail(){
+  stopped=false;retry.hidden=true;percent=0;update();
+  const extra=new Uint8Array(outerSize);
+  let i=0,filled=0;
+  async function run(){
+   while(i<outer.length&&!stopped){
+    const row=outer[i++];
+    try{
+     extra.set(new Uint8Array(await load(row)),row[1]);
+     filled+=row[2];percent=Math.floor(100*filled/outerSize);update();
+     if(filled===outerSize&&!demo222)status.textContent='Preparing island habitats…';
+    }catch(e){stopped=true;update()}
+   }
+  }
+  await Promise.all([run(),run(),run()]);
+  if(stopped){retry.hidden=false;retry.onclick=()=>{canvas.focus();sail()};return}
+  try{if(!demo222)engine.copyToFS('/islands.pck',extra.buffer);panel.dataset.download='done'}catch(e){window.koaVoyage.failed()}
+ }
+ const demo222=new URLSearchParams(location.search).get('demo')==='jolt';
+ if(!demo222)panel.hidden=false;
+ await sail();
  if(cache){
-  const keep=new Set([...files,...Object.values(runtimes)].map(([path])=>new URL(path,document.baseURI).href));
+  const keep=new Set([...files,...outer,...Object.values(runtimes)].map(([path])=>new URL(path,document.baseURI).href));
   cache.keys().then(keys=>Promise.all(keys.filter(key=>!keep.has(key.url)).map(key=>cache.delete(key)))).catch(()=>{});
  }
 }
 play.onclick=()=>start().catch(fail);
 window.addEventListener('keydown',e=>{if(cover.hidden&&['F2','F5','Tab','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault()},true);
 </script></html>
-
