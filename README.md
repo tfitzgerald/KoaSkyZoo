@@ -1,10 +1,10 @@
 # [Koa’s Sky Zoo](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-## Choose your edition · 20.24 beta 1
+## Choose your edition · 20.25 beta 1
 
-[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.24.0-beta.1/KoaSkyZoo-20.24-Setup.exe) · [All 20.24 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.24.0-beta.1)
+[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.25.0-beta.1/KoaSkyZoo-20.25-Setup.exe) · [All 20.25 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.25.0-beta.1)
 
-[Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.24.0-beta.1/Koa-20.24-Windows.zip) · [Web ZIP for self-hosting](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.24.0-beta.1/Koa-20.24-Web.zip)
+[Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.25.0-beta.1/Koa-20.25-Windows.zip) · [Web ZIP for self-hosting](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.25.0-beta.1/Koa-20.25-Web.zip)
 
 Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
 
@@ -18,6 +18,12 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 
 **Recorded in 20.20** · [Download the MP4s](videos/20.20) · [Thane on YouTube](https://www.youtube.com/@thane-s2k)
 <!-- studio-end -->
+
+## The Living Islands
+
+Choose **Meet the panda free** in the browser to start in an unused slot. The main menu keeps your existing expeditions available. Explore new highland trails and follow the water below the arches on waterfall islands. Watch for wildlife foraging, resting and chasing nearby companions. Rain brings lightning, and motes glow after dark.
+
+In free play press **8** to check your daily assignment. Photograph different subjects with **C** and a click. Press **9** to save your latest discovery as a PNG postcard. Completing the assignment earns a stamp. Your collection stays on this device.
 
 ## Windows shutdown fix
 
@@ -130,7 +136,7 @@ Every island now has **at least four times the area** inside its exploration bou
 
 ![Exploring Emerald Canopy in the island expansion](media/emerald207.png)
 
-**Web beta 20.24 · Linux and Windows desktops**<br>
+**Web beta 20.25 · Linux and Windows desktops**<br>
 Fly a winged gondola, film a red panda and watch the village judge your movie. No installer or account required.
 
 1. Open the [game page](https://tfitzgerald.github.io/KoaSkyZoo/) in a desktop browser with WebGL 2 and hardware acceleration. Click **Play in browser**. The first load can transfer up to 359 MB.
@@ -154,12 +160,12 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.24.0-beta.1/KoaSkyZoo-20.24-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
+  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.25.0-beta.1/KoaSkyZoo-20.25-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
   <a href="#watch-and-play"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 20.24** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.24.0-beta.1/KoaSkyZoo-20.24-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.24.0-beta.1/Koa-20.24-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
+**Windows 11 · Public beta 20.25** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.25.0-beta.1/KoaSkyZoo-20.25-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.25.0-beta.1/Koa-20.25-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
 
 [Thane on YouTube](https://www.youtube.com/@thane-s2k) · [Watch the wildlife audition](https://www.youtube.com/shorts/QakGHwnd0VI) · [How to play (20.9)](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Walkthrough archive (20.18)](https://www.youtube.com/watch?v=xhv6QOF5zaw)
  · [Download earlier videos](videos)
@@ -170,7 +176,7 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a five-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.24.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.25.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
 
 ## Explore the new wildlife
 
@@ -178,8 +184,8 @@ Select **Wildlife viewer** on the title screen to browse 37 views of creatures, 
 
 ## Take your first flight on Windows
 
-1. Open **KoaSkyZoo-20.24-Setup.exe** and confirm installation. No separate ZIP is needed.
-2. Open **Koa Sky Zoo 20.24 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
+1. Open **KoaSkyZoo-20.25-Setup.exe** and confirm installation. No separate ZIP is needed.
+2. Open **Koa Sky Zoo 20.25 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
 
