@@ -34,7 +34,7 @@ kbd{border:1px solid currentColor;border-radius:4px;padding:1px 6px}
 @media(max-width:540px){article{padding-top:32px}h1{font-size:60px}.lead{font-size:21px}.strip{font-size:10px}aside{padding:14px}#watch{font-size:13px}}
 </style>
 <canvas id="canvas" tabindex="0" aria-label="Koa Sky Zoo game"></canvas>
-<main id="cover"><article><b>20.20 &nbsp; / &nbsp; WEB BETA</b><h1>Koa’s<br>Sky Zoo</h1>
+<main id="cover"><article><b>20.21 &nbsp; / &nbsp; WEB BETA</b><h1>Koa’s<br>Sky Zoo</h1>
 <p class="lead">Can you catch the red panda waving?</p>
 <p>Fly between floating islands. Film five seconds of wildlife and premiere your best take at the village cinema.</p>
 <aside>
@@ -45,7 +45,7 @@ kbd{border:1px solid currentColor;border-radius:4px;padding:1px 6px}
  <p id="weekly"></p>
  <small>On foot in free play, press <kbd>7</kbd> for the local leaderboard and exports. Each Monday brings a new challenge.</small>
 </aside>
-<div class="editions"><button id="play">▶ &nbsp; Play free in browser</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.20.0-beta.1/KoaSkyZoo-20.20-Setup.exe">Download for Windows 11</a></div>
+<div class="editions"><button id="play">▶ &nbsp; Play free in browser</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.21.0-beta.1/KoaSkyZoo-20.21-Setup.exe">Download for Windows 11</a></div>
 <section hidden id="countChoice" aria-label="Optional gameplay statistics">
 <style>
 #countChoice{width:min(100%,510px);margin:18px 0 0;padding:14px 18px 12px;border:1px solid #8fc6b87a;border-left:4px solid #ffd47c;border-radius:12px;background:#062630f5;color:#ebf5f1;font-size:15px;line-height:1.42}
@@ -140,12 +140,12 @@ We count visits, visits from YouTube, game starts, active play time, tutorial fi
 </script>
 
 <progress id="meter" hidden></progress><div id="status" role="status"></div>
-<small>Free 20.20 beta • Browser requires WebGL 2 (about 398 MB).<br>Windows 11 x64 installer is unsigned. Saves stay separate on each platform.</small>
+<small>Free 20.21 beta • Browser requires WebGL 2 (first load about 359 MB, reusable on this device).<br>Windows 11 x64 installer is unsigned. Saves stay separate on each platform.</small>
 <small>In a new slot, choose <strong>Meet the red panda</strong> for a quick start or <strong>First flight with Koa</strong> for the whole tour. Press 4 or click the season badge to change seasons. Esc pauses and F2 saves. Follow the on-screen prompts.</small>
 <footer><a href="https://www.youtube.com/watch?v=TpHPbzT_jrs" target="_blank" rel="noopener">How to play</a><a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose" target="_blank" rel="noopener">Feedback</a><a href="licenses.txt" target="_blank">Licenses</a></footer>
 <noscript>Turn on JavaScript to play.</noscript></article></main>
 <script src="index.js"></script><script>
-const files=[["isle-35426bc19e513bb7.bin", 0, 16777216, "5827b787232b00d6a9799afe46a58516d10f20bc363f17199f8df29c83c6f1e3"], ["isle-733682de4b3ac0e7.bin", 16777216, 16777216, "48140476e6c275354838f1948c809519763d072d27727b1d3d18cfcbceb43811"], ["isle-9dbe2ed23dbf8ab7.bin", 33554432, 16777216, "ace90830882a70a2d6190a6e24b3872b8262926f64e09d014e0b5a0983822f00"], ["isle-9d2641e8af152bba.bin", 50331648, 16777216, "95223975b1c09366d48fda54de608a70b84da966abb3694abba70730fb4bbeb2"], ["isle-5ef85e22c1b4b1da.bin", 67108864, 16777216, "c2c35e4ac0dc52208d71af04fb0262daba20c8403ec3f11f2f6c00f2935586b2"], ["isle-02b45546eab8fb55.bin", 83886080, 16777216, "d563c5feab7ef3d6b2f0fd374953bf61d8d61666fda45b3719d2b7af030a33f3"], ["isle-415ce1fcd337ed12.bin", 100663296, 16777216, "e7eaaab00b415799b97b1841880691daeb8fe23f013cc7d69d13a0df82af83be"], ["isle-995d4bf7124e313b.bin", 117440512, 16777216, "64b5931051400624c56c41d3a98ecf3fd6d97e693f8ef64732e29de89fb851ca"], ["isle-f4633dfded2fbe2f.bin", 134217728, 16777216, "93d95cdeec6046b67d35ded50e79f4b3e49b8f3b38e39a0ba3eb7145cf335b09"], ["isle-0cb8ce91b972e9e2.bin", 150994944, 16777216, "296987cc0caaacbc9016d94fe53fe9c3afad4221a0e190b7910465b01b07cc5d"], ["isle-48bff3cee1d9ba49.bin", 167772160, 16777216, "3e768490894391400e8899e9179319edb88b8092ecb8bc313d1bc0e22cc93b8f"], ["isle-99b69bcc1573d151.bin", 184549376, 16777216, "ff8389fe67f351501840c78b944c2f192dd599c15843898a633788af54337231"], ["isle-16066a04722672ce.bin", 201326592, 16777216, "a06e417e28ec27ba9c722d4ffb7d37ae7e3216030cc71c928b952d9b5095e541"], ["isle-9cf9bfe42c8bdec7.bin", 218103808, 16777216, "e4c4a1b6eb4d4a1028820d7fffdf4981f59dad2b7444ad3482f4fc0fc9a2ea7e"], ["isle-afdac4f9d53e518c.bin", 234881024, 16777216, "eb6d75689653ff57d1a6523336402cdb7373927fed5a8e0cb9ac17b16b4818c4"], ["isle-22d73065f9bf931f.bin", 251658240, 16777216, "cb3d88d4975eef0e931513a1e862966cb55d1a1b52ef52e4f807e6f3367238d3"], ["isle-c366b17092cec20e.bin", 268435456, 16777216, "a2e98eeabf604747e2a2acb389e827df1c34d272ae0c3a7db8060b19f8ff052d"], ["isle-4e144c4a20f26b16.bin", 285212672, 16777216, "7f8d5819bdeebb00ba4a6ad61a464f7495e8d813fe6c1d9d297235d41cc0fab1"], ["isle-0eaa551a8d87bfdb.bin", 301989888, 16777216, "03a0282aef00c140cd367536778a2b92266fd81cfa5456311400a5fa84ba8e46"], ["isle-c5b057cb69b865d5.bin", 318767104, 16777216, "1ee6e6d4451567488d5bb3a42f0ef55144789894e18bf44afd301fe4b9a73e3b"], ["isle-54d62c515175ffec.bin", 335544320, 14954768, "df04039e0e44676f62d7474c9b596c699c3560c990f36213da775f2e3324f989"]], size=350499088, display=document.querySelector('#status'),meter=document.querySelector('#meter'),play=document.querySelector('#play'),cover=document.querySelector('#cover'),canvas=document.querySelector('#canvas');
+const files=[["isle-bfe28cd18b2d6932.bin", 0, 16777216, "2915cf076eabe9befa4f7b4472993d1d63d472b56d7cb190e7e9faae4c4f3ec7"], ["isle-00503832ce81109f.bin", 16777216, 16777216, "d29508a397fcc2ae976709eda49a73fe72f58fbca61b131b5d392ce88c47d9bf"], ["isle-24940eac45c3211c.bin", 33554432, 16777216, "cfc646ebf2eac88ca603eaeda2fed0e94176f14831775fc91b94ea33625c0a44"], ["isle-2de6935bee6d5685.bin", 50331648, 16777216, "20d6701d19afba43217e5a52607fd74a67d494256565f0a5942b0f37a8cdad2c"], ["isle-43f3c999f260813e.bin", 67108864, 16777216, "f120e0cb93d7b72d19188535c033350a5dd461702882e9d73b2563a3e676a5a8"], ["isle-b849ac1fd918980f.bin", 83886080, 16777216, "f84afa1c0f3ab9edc8beab875736b1e497ef3ea20d507a43c76a0008b1cf43ab"], ["isle-67f5f23badab8048.bin", 100663296, 16777216, "5e6e40c6411c8179ef9a176c56c538fd1da9509d3d07d51452ecca0f7fb0d53f"], ["isle-0de68ad72c000ef8.bin", 117440512, 16777216, "0f0bdf2bf2bb811773cdf54b4c96c8a56c11ec8bd6510a96e6d5ab697673b05f"], ["isle-9e360004c499c649.bin", 134217728, 16777216, "bc64d527854c092ee03fa19aa7373c7ab002864465a01c31b890b15a15853f87"], ["isle-ceba73a77a587d87.bin", 150994944, 16777216, "3d62c23182f9f4cf3fd1478fa948d3b28a457cc32998768be5ecf871168402e8"], ["isle-b7c88aa185991bd5.bin", 167772160, 16777216, "70ec0e895542bff21bdc0f690d57cf1b17704392bc11fa05ca4c647906769c63"], ["isle-40592add4c275b30.bin", 184549376, 16777216, "1163c08fa179f1b8a8d622e1898137cc716b2b2811acfb93abd642b51b7ede44"], ["isle-c70b7207af7acd1b.bin", 201326592, 16777216, "e47aab1f98af3bbd200d1242bad11d34e2fe66ead13c8d7c3bd9ccc5a5db2995"], ["isle-b04b04f8b238774b.bin", 218103808, 16777216, "7de08c7d6739a64e6941b4bb266f1cbbbfc067fa9002b92f53f75a94fae7e780"], ["isle-56f7125e85d230d6.bin", 234881024, 16777216, "38d68df70c28ca64b4150f1f0ad0a59c65241342ab50afcb5a16cac78399dd98"], ["isle-20aee163a92b5ac6.bin", 251658240, 16777216, "9234aef471d84efe238d81280caccdb20509708297c8c0aa8e7a97f25989eefd"], ["isle-9ce08d7d19141e6a.bin", 268435456, 16777216, "0a57e892a5fa881ec6858a62a0cb0c6a43c4623bf18d0063b92a526f9be76438"], ["isle-706fc05586243318.bin", 285212672, 16777216, "9814d44369715648a8d3745328c73e11d18ddbbeccf3d3c0073ba703234ae26e"], ["isle-4a59d269eb62dae6.bin", 301989888, 16777216, "17b53e3351b984e2adaa13be30f1ad5371745d8ec7e435eeba2bbdc60b9a1e29"], ["isle-785bece718f2c0d0.bin", 318767104, 16777216, "d9f2175ce6b96de646514747bc5d076f2ca76ebbe33dc535e3b00e0914499496"], ["isle-41ab37119f06af58.bin", 335544320, 14954752, "b27169f4083742c40d0728b5b863882ddad11d647be96496667be06bb46a9640"]], size=350499072, display=document.querySelector('#status'),meter=document.querySelector('#meter'),play=document.querySelector('#play'),cover=document.querySelector('#cover'),canvas=document.querySelector('#canvas');
 const reel=document.querySelector('#reel'),watch=document.querySelector('#watch');
 const local=new Date(),week=Math.floor((Date.now()/1000-local.getTimezoneOffset()*60-345600)/604800);
 document.querySelector('#weekly').textContent=['Steady hands · Keep your subject in frame.','Wild encounters · Catch a rare move.','Close to nature · Get a close-up.','Scenic storyteller · Frame the landscape.'][week%4];
@@ -159,25 +159,65 @@ async function start(){
  if(!matchMedia('(prefers-reduced-motion: reduce)').matches && innerWidth>1120)reel.play().catch(()=>{});
  if(!window.Engine||!window.WebAssembly||!document.createElement('canvas').getContext('webgl2'))throw Error('Use a current desktop browser with WebGL 2 and hardware acceleration enabled.');
  const engine=new Engine({executable:'index',gdextensionLibs:['libeffekseer.nothreads.wasm','libterrain.web.release.wasm32.nothreads.wasm'],canvas,canvasResizePolicy:2,focusCanvas:true,args:['--main-pack','index.pck',...(new URLSearchParams(location.search).get('demo')==='jolt'?['--','--jolt-demo']:[])],onExit:()=>location.reload()});
- let next=0,done=0;const pack=new Uint8Array(size);
+ const runtimes={"index.side.wasm": ["isle-85473bead1cf62c4.bin", 0, 44072184, "85473bead1cf62c408d034189fae423594c45fef403fc0707a72bb8e2b87a6d2"], "index.wasm": ["isle-d37e06f7126849a8.bin", 0, 1508095, "d37e06f7126849a81fa099f1cf89f0d8ccbb87502b8c857492490dff66fad95a"], "libeffekseer.nothreads.wasm": ["isle-aad1ef50eedbff66.bin", 0, 3214031, "aad1ef50eedbff66dc7a22b66fa7c58797e0b2c03ce5e0fff09f4b9b8841fd24"], "libterrain.web.release.wasm32.nothreads.wasm": ["isle-abdcca16f5ea443e.bin", 0, 2117798, "abdcca16f5ea443ed30ebc6e9687ecdc03351eb2c597e503513a97e5e41e398d"]};
+ const originalFetch=window.fetch;
+ const network=originalFetch.bind(window);
+ let cache;
+ try{cache=await caches.open('koa-sky-zoo-assets-v1')}catch{}
+ let next=0,done=0,reused=0;
+ const pack=new Uint8Array(size);
  meter.hidden=false;meter.scrollIntoView({block:'center'});meter.max=size;meter.value=0;display.textContent='Loading islands…';
- async function worker(){
- while(next<files.length&&!failed){
- const [path,offset,n,hash]=files[next++];
- for(let attempt=0;attempt<3;attempt++){
- try{
- const response=await fetch(path,{cache:attempt?'reload':'default'});
- if(!response.ok)throw Error('Download interrupted ('+response.status+'). Check your connection.');
- if(!window.DecompressionStream)throw Error('Update your browser to unpack this game.');
- const data=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
- if(data.byteLength!==n||Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('')!==hash)throw Error('Incomplete game data. Please reload.');
- pack.set(new Uint8Array(data),offset);done+=n;meter.value=done;display.textContent='Loading islands · '+Math.floor(100*done/size)+'%';break;
- }catch(e){if(attempt===2)throw e;await new Promise(resolve=>setTimeout(resolve,750*(1+attempt)))}
+ async function unpack(response,n,hash){
+  if(!response.ok)throw Error('Download interrupted ('+response.status+'). Check your connection.');
+  const data=await new Response(response.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  if(data.byteLength!==n||Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),x=>x.toString(16).padStart(2,'0')).join('')!==hash)throw Error('Incomplete game data. Please reload.');
+  return data;
  }
- }}
- await Promise.all([engine.init('index'),worker(),worker(),worker(),worker()]);
- display.textContent='Preparing your first flight… This can take a minute.';meter.removeAttribute('value');
- await engine.preloadFile(pack.buffer,'index.pck');await engine.start();reel.pause();cover.hidden=true;canvas.focus();
+ async function load([path,offset,n,hash]){
+  if(!window.DecompressionStream)throw Error('Update your browser to unpack this game.');
+  if(cache)try{
+   const hit=await cache.match(path);
+   if(hit){const data=await unpack(hit,n,hash);reused++;return data}
+  }catch{}
+  for(let attempt=0;attempt<3;attempt++){
+   try{
+    const response=await network(path,{cache:attempt?'reload':'default'});
+    // Cache an immutable blob. Cloning large streaming responses can stall cache writes.
+    const blob=cache && response.ok ? await response.blob():null;
+    const data=await unpack(blob?new Response(blob):response,n,hash);
+    if(blob)cache.put(path,new Response(blob)).catch(()=>{});
+    return data;
+   }catch(e){if(attempt===2)throw e;await new Promise(resolve=>setTimeout(resolve,750*(1+attempt)))}
+  }
+ }
+ async function worker(){
+  while(next<files.length&&!failed){
+   const entry=files[next++];
+   pack.set(new Uint8Array(await load(entry)),entry[1]);
+   done+=entry[2];meter.value=done;
+   display.textContent='Loading islands · '+Math.floor(100*done/size)+'%'+(reused?' · '+reused+' files reused':'');
+  }
+ }
+ // Serve only Godot's exact same-origin module requests during startup.
+ const modules=new Map(Object.entries(runtimes).map(([name,entry])=>[new URL(name,document.baseURI).href,load(entry)]));
+ window.fetch=async function(input,init){
+  const request=input instanceof Request;
+  const url=new URL(request?input.url:input,document.baseURI);
+  const method=init?.method||(request?input.method:'GET');
+  if(method!=='GET'||!modules.has(url.href))return network(input,init);
+  const data=await modules.get(url.href);
+  return new Response(data,{headers:{'Content-Type':'application/wasm','Content-Length':String(data.byteLength)}});
+ };
+ try{
+  await Promise.all([...modules.values(),engine.init('index'),...Array.from({length:5},worker)]);
+  display.textContent='Preparing your first flight… This can take a minute.';meter.removeAttribute('value');
+  await engine.preloadFile(pack.buffer,'index.pck');await engine.start();
+ }finally{window.fetch=originalFetch;modules.clear()}
+ reel.pause();cover.hidden=true;canvas.focus();
+ if(cache){
+  const keep=new Set([...files,...Object.values(runtimes)].map(([path])=>new URL(path,document.baseURI).href));
+  cache.keys().then(keys=>Promise.all(keys.filter(key=>!keep.has(key.url)).map(key=>cache.delete(key)))).catch(()=>{});
+ }
 }
 play.onclick=()=>start().catch(fail);
 window.addEventListener('keydown',e=>{if(cover.hidden&&['F2','F5','Tab','ArrowUp','ArrowDown','ArrowLeft','ArrowRight','Space'].includes(e.code))e.preventDefault()},true);
