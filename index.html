@@ -46,7 +46,7 @@ kbd{border:1px solid currentColor;border-radius:4px;padding:1px 6px}
  <p id="weekly"></p>
  <small>On foot in free play, press <kbd>7</kbd> for the local leaderboard and exports. Each Monday brings a new challenge.</small>
 </aside>
-<div class="editions"><button id="instant">▶ &nbsp; Meet the panda free</button><button id="play">Main menu &amp; saves</button><a class="installer" href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/KoaSkyZoo-20.26-Setup.exe">Download for Windows 11</a></div>
+<div class="editions"><button id="instant">▶ &nbsp; Meet the panda free</button><button id="play">Main menu &amp; saves</button></div>
 <section hidden id="countChoice" aria-label="Optional gameplay statistics">
 <style>
 #countChoice{width:min(100%,510px);margin:18px 0 0;padding:14px 18px 12px;border:1px solid #8fc6b87a;border-left:4px solid #ffd47c;border-radius:12px;background:#062630f5;color:#ebf5f1;font-size:15px;line-height:1.42}
@@ -109,7 +109,7 @@ We count visits, visits from YouTube, game starts, active play time, tutorial fi
  addEventListener('storage',e=>{if(e.key===key||e.key===null)enable(get(key)==='yes')});
  document.querySelector('#countChoice').hidden=false;
  enable(get(key)==='yes');
- document.querySelector('.installer').addEventListener('click',()=>send('click'));
+ document.querySelector('.installer')?.addEventListener('click',()=>send('click'));
  async function start(){
   if(!consent)return;
   const today=day.format(new Date()),old=get(dayKey);
@@ -141,7 +141,7 @@ We count visits, visits from YouTube, game starts, active play time, tutorial fi
 </script>
 
 <progress id="meter" hidden></progress><div id="status" role="status"></div>
-<small>Free 20.26 beta • Browser requires WebGL 2 (about 223 MB to start, 359 MB total, reusable on this device).<br>Windows 11 x64 installer is unsigned. Saves stay separate on each platform.</small>
+<small>Free 20.26 beta • Browser requires WebGL 2 (about 223 MB to start, 359 MB total, reusable on this device).<br>Windows downloads are paused. Microsoft Defender flagged the 20.26 installer. Do not run it or bypass the warning.</small>
 <small>Quick start uses an empty save slot. For the guided flight, choose Main menu. In free play press <kbd>8</kbd> for today’s photo challenge and <kbd>9</kbd> to download a postcard. Press 4 or click the season badge to change seasons. Esc pauses and F2 saves. Follow the on-screen prompts.</small>
 <footer><a href="https://www.youtube.com/watch?v=TpHPbzT_jrs" target="_blank" rel="noopener">How to play</a><a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose" target="_blank" rel="noopener">Feedback</a><a href="licenses.txt" target="_blank">Licenses</a></footer>
 <noscript>Turn on JavaScript to play.</noscript></article></main>
