@@ -2,9 +2,9 @@
 
 ## Choose your edition · 20.26 beta 1
 
-[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/) · [Download for Windows 11](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/KoaSkyZoo-20.26-Setup.exe) · [All 20.26 files](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.26.0-beta.1)
+[▶ Play in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-[Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/Koa-20.26-Windows.zip) · [Web ZIP for self-hosting](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/Koa-20.26-Web.zip)
+> **Windows downloads are paused. Microsoft Defender flagged the 20.26 installer. Do not run it or bypass the warning.**
 
 Both editions include the Wildlife Cinematographer Challenge. Progress is saved separately on each platform.
 
@@ -166,12 +166,11 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 
 <p align="center">
-  <a href="https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/KoaSkyZoo-20.26-Setup.exe"><img src="media/download.png" width="218" alt="Download & Play" /></a>
   <a href="#watch-and-play"><img src="media/trailer.png" width="254" alt="Watch Gameplay Trailer" /></a>
   <a href="https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose"><img src="media/report.png" width="212" alt="Report a Problem" /></a>
 </p>
 
-**Windows 11 · Public beta 20.26** — Free offline game. [Download the installer (394 MB)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/KoaSkyZoo-20.26-Setup.exe) or [get the portable ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.26.0-beta.1/Koa-20.26-Windows.zip). No GitHub account needed. The beta is unsigned and Windows may show a warning.
+**Windows 11** · Windows downloads are paused. Microsoft Defender flagged the 20.26 installer. Do not run it or bypass the warning.
 
 [Thane on YouTube](https://www.youtube.com/@thane-s2k) · [Watch the wildlife audition](https://www.youtube.com/shorts/QakGHwnd0VI) · [How to play (20.9)](https://www.youtube.com/watch?v=nH5iThYMsjk) · [Walkthrough archive (20.18)](https://www.youtube.com/watch?v=xhv6QOF5zaw)
  · [Download earlier videos](videos)
@@ -182,16 +181,16 @@ Get close to a red panda and keep it in frame for five seconds. At the village c
 
 Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a five-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-[Windows beta and release notes](https://github.com/tfitzgerald/KoaSkyZoo/releases/tag/v20.26.0-beta.1) · [Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
+[Report a problem or share an idea](https://github.com/tfitzgerald/KoaSkyZoo/issues/new/choose)
 
 ## Explore the new wildlife
 
 Select **Wildlife viewer** on the title screen to browse 37 views of creatures, plants and Emerald Canopy. Use the arrow keys to browse and zoom, A and D to orbit, and Esc to return. Follow birds in flight and look for the new feather and flower details.
 
-## Take your first flight on Windows
+## Take your first flight in a desktop browser
 
-1. Open **KoaSkyZoo-20.26-Setup.exe** and confirm installation. No separate ZIP is needed.
-2. Open **Koa Sky Zoo 20.26 Preview** on your desktop. If using the ZIP instead, extract everything and open **KoaSkyZoo.exe** beside the Runtime folder.
+1. [Open the browser game](https://tfitzgerald.github.io/KoaSkyZoo/).
+2. Select **Main menu & saves**.
 3. Select an empty slot and **First flight with Koa**. Follow the gold button. Use **Repeat** to hear a prompt again, or **Pause** to get help.
 4. After the show choose **Explore**, then **Reef expedition** or press **U** at home. Press **L** for the atlas. Look for night visitors, dive below the reefs, and revisit old islands as new residents arrive.
 
@@ -224,7 +223,7 @@ The guided flight handles landing. Missing a ring is fine. Three independent sav
 
 ## Before playing
 
-- This unsigned Windows x64 beta targets Windows 11 with Vulkan graphics and .NET Framework 4.8. Check the ZIP against the release checksum. Windows may display a reputation warning.
+- Keep antivirus protection enabled. Leave any flagged files in quarantine.
 - Select **Settings → Light** for slower computers. Frame rates depend on the GPU. The first launch may take longer while shaders and local narration are prepared.
 - Koa uses an installed English Windows voice when available. Written instructions always work.
 - The Windows game runs offline. Its camera records the game world only. No sign-in, microphone or webcam is needed. This build uses the 19.7 save folder. Keep your older saves and game folder if upgrading from 18.2.
