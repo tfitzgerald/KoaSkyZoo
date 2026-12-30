@@ -34,11 +34,13 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 - Phones and tablets aren’t supported yet.
 - Windows requires a 64-bit Windows 11 PC. Browser and Windows saves are separate.
 
-## Choose your edition · 20.26 beta 1
+## Choose your edition · 20.27 beta 1
 
 [Play free in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
 
-> **Windows downloads are paused. Microsoft Defender flagged the 20.26 installer. Do not run it or bypass the warning.**
+[Windows 11 installer (MSI)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/KoaSkyZoo-20.27-Setup.msi) · [Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/Koa-20.27-Windows.zip) · [Web hosting ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/Koa-20.27-Web.zip) · [Checksums](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/Koa-20.27-SHA256.txt)
+
+> Microsoft Defender flagged the old 20.26 installer. Do not run it or bypass the warning. The new unsigned MSI uses standard Windows Installer actions.
 
 ## Get started
 
