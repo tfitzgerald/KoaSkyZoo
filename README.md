@@ -50,6 +50,12 @@ For portable play, extract the entire Windows ZIP and open **KoaSkyZoo.exe** fro
 
 The corrected window title uses 20.27. The original save location remains unchanged. Removing the MSI through **Settings → Apps → Installed apps** leaves your saves in place.
 
+## Underwater exploration
+
+In free play, finish landing and close the camera and menus. At Mistvale Hollow or on any generated island, press **U** to dive. Press **U** again to surface.
+
+On Emerald Canopy, Crystal Heights, Saffron Mesa, Opal Atoll and Duskwood, **U** has no effect in 20.27. Press **L** and select **Reef expedition** to travel to a reef. Swim with **WASD**, descend with **Ctrl** and rise with **Space**.
+
 ## Get started
 
 1. Click **Play free in your browser** above.
