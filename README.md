@@ -32,7 +32,13 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 - A desktop or laptop with a current browser that supports WebGL 2, such as Chrome or Edge, and a keyboard and mouse.
 - The first visit downloads about **223 MB** before play starts, so start on a good connection. Later visits reuse the files on your device.
 - Phones and tablets aren’t supported yet.
-- **Windows download:** paused while a Microsoft Defender warning on the 20.26 installer is checked. Please play in the browser for now, and don’t run the flagged installer or bypass the warning.
+- Windows requires a 64-bit Windows 11 PC. Browser and Windows saves are separate.
+
+## Choose your edition · 20.26 beta 1
+
+[Play free in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
+
+> **Windows downloads are paused. Microsoft Defender flagged the 20.26 installer. Do not run it or bypass the warning.**
 
 ## Get started
 
