@@ -4,7 +4,7 @@
 
 Pilot Koa’s balloon to Emerald Canopy. Find a red panda, photograph it, and record a five-second film. Fly back to Mistvale to share your footage with the village. The animals stay wild. Your pictures and movies become the zoo.
 
-A free wildlife game for families. No account and nothing to install.
+Play free in a desktop browser without installing anything, or download the offline Windows 11 edition. No account is required.
 
 ### [▶ Play free in your browser](https://tfitzgerald.github.io/KoaSkyZoo/)
 
@@ -25,7 +25,7 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 
 - **What kids do:** fly, explore, photograph animals and plants, and make five-second films that the village cinema scores.
 - **Sharing one computer:** three save slots let family members keep their own discoveries.
-- **Privacy:** no sign-in, camera or microphone is needed, and nothing is uploaded by the game. Saves stay on your device.
+- **Privacy** — Saves, photos and films stay on your device. The English browser edition lets you opt in to anonymous gameplay statistics. You can play with sharing off. No webcam or microphone is required.
 
 ## What you need
 
@@ -41,6 +41,14 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 [Windows 11 installer (MSI)](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/KoaSkyZoo-20.27-Setup.msi) · [Portable Windows ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/Koa-20.27-Windows.zip) · [Web hosting ZIP](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/Koa-20.27-Web.zip) · [Checksums](https://github.com/tfitzgerald/KoaSkyZoo/releases/download/v20.27.0-beta.1/Koa-20.27-SHA256.txt)
 
 > Microsoft Defender flagged the old 20.26 installer. Do not run it or bypass the warning. The new unsigned MSI uses standard Windows Installer actions.
+
+### Installing 20.27 on Windows 11
+
+Download **KoaSkyZoo-20.27-Setup.msi** (387 MB), scan it with your updated antivirus and open it to install for your Windows account. Launch **Koa Sky Zoo 20.27** from the desktop shortcut. If you see a security warning, stop. You can play in the browser instead.
+
+For portable play, extract the entire Windows ZIP and open **KoaSkyZoo.exe** from the extracted folder. Keep all the accompanying files together.
+
+The corrected window title uses 20.27. The original save location remains unchanged. Removing the MSI through **Settings → Apps → Installed apps** leaves your saves in place.
 
 ## Get started
 
