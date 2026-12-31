@@ -42,19 +42,22 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 
 > Microsoft Defender flagged the old 20.26 installer. Do not run it or bypass the warning. The new unsigned MSI uses standard Windows Installer actions.
 
-### Installing 20.27 on Windows 11
+### Installing on Windows 11
 
 Download **KoaSkyZoo-20.27-Setup.msi** (387 MB), scan it with your updated antivirus and open it to install for your Windows account. Launch **Koa Sky Zoo 20.27** from the desktop shortcut. If you see a security warning, stop. You can play in the browser instead.
 
 For portable play, extract the entire Windows ZIP and open **KoaSkyZoo.exe** from the extracted folder. Keep all the accompanying files together.
 
-The corrected window title uses 20.27. The original save location remains unchanged. Removing the MSI through **Settings → Apps → Installed apps** leaves your saves in place.
+The original save location remains unchanged. Removing the MSI through **Settings → Apps → Installed apps** leaves your saves in place.
 
-## Underwater exploration
+## Underwater exploration by version
 
-In free play, finish landing and close the camera and menus. At Mistvale Hollow or on any generated island, press **U** to dive. Press **U** again to surface.
+Check **Choose your edition** above for the current public download. Finish landing in free play and close the camera and menus before diving.
 
-On Emerald Canopy, Crystal Heights, Saffron Mesa, Opal Atoll and Duskwood, **U** has no effect in 20.27. Press **L** and select **Reef expedition** to travel to a reef. Swim with **WASD**, descend with **Ctrl** and rise with **Space**.
+- **20.28 preview · Pearl Passage** — Press **U** on foot in Mistvale or on any island, including the five original islands. Follow the golden pearls through four arches in two caves to find the Prism giant clam and Emberveil octopus. Try filming each for five seconds. Underwater, press **5** to restart or **6** to swim freely.
+- **20.27** — Press **U** in Mistvale Hollow or on a generated island. On Emerald Canopy, Crystal Heights, Saffron Mesa, Opal Atoll and Duskwood, press **L** and select **Reef expedition** instead. The four-arch trail requires 20.28.
+
+In both versions, swim with **WASD**, descend with **Ctrl**, rise with **Space** and press **U** to surface.
 
 ## Get started
 
