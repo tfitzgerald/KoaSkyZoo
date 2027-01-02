@@ -21,6 +21,18 @@ Fly over the falls and catch the red panda waving. | Follow Koa from the camera 
 **Recorded in 20.20** · [Download the MP4s](videos/20.20) · [Thane on YouTube](https://www.youtube.com/@thane-s2k)
 <!-- studio-end -->
 
+## Wildhaven Bilingual · English / Español
+
+*In testing · En pruebas* — These controls are coming in the Wildhaven preview. The public 20.27 downloads below still use English. Los controles de idioma están en pruebas. La versión pública 20.27 sigue en inglés.
+
+**English** — Choose **English / Español** on the title screen or in **Settings**. Press **F8** during play to switch languages without leaving your expedition. Hover over a translated label or button to see the other language. For example, hover over **Explorar libremente** to see **Explore freely**.
+
+**Español** — Selecciona **English / Español** en la pantalla de inicio o en **Ajustes**. Pulsa **F8** durante la partida para cambiar de idioma sin salir de la expedición. Pasa el cursor sobre un texto o botón traducido para ver su equivalente en el otro idioma.
+
+Windows and your browser remember your choices separately. Narration remains in English.
+
+Windows y el navegador guardan tus preferencias por separado. La narración sigue en inglés.
+
 ## For parents
 
 - **What kids do:** fly, explore, photograph animals and plants, and make five-second films that the village cinema scores.
